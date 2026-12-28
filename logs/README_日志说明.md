@@ -30,7 +30,7 @@
 
 ```powershell
 # 项目根目录需包含 data/、features/、result/，并已安装 requirements.txt
-$env:HERB_ROOT = "D:\Jupyter\Herb_Recommendation_2026"
+$env:HERB_ROOT = "<你的项目根目录>"
 python final_best_v106b\final_v106b.py
 ```
 
