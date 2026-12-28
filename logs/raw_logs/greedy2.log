@@ -1,0 +1,42 @@
+=== Power=0.95 ===
+/home/lmy/projects/Herb_Recommendation_2026/run_greedy2.py:41: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+  fold1 done
+  fold2 done
+  fold3 done
+  fold4 done
+  fold5 done
+Power=0.95 | 贪心稀疏嵌套 OOF F1@5: 0.24177
+=== Power=1.00 ===
+  fold1 done
+  fold2 done
+  fold3 done
+  fold4 done
+  fold5 done
+Power=1.00 | 贪心稀疏嵌套 OOF F1@5: 0.24179
+=== Power=1.05 ===
+  fold1 done
+  fold2 done
+  fold3 done
+  fold4 done
+  fold5 done
+Power=1.05 | 贪心稀疏嵌套 OOF F1@5: 0.24192
+
+>>> 最优贪心稀疏嵌套 OOF F1@5: 0.24192 (power=1.05) (对比 V12b: 0.24178)
+>>> 非零权重模型:
+  * V12b-M3(SwiGLU-ASL)       : 0.025
+  * V12b-M4(DeepSwiGLU-LN)    : 0.080
+  * V12b-M5(DCNv2-LN)         : 0.275
+  * V12b-M6(MultiDAE)         : 0.285
+  * V13-M2(TransV3-ASL)       : 0.015
+  * V13-M3(SwiGLUV3-ASL)      : 0.070
+  * V13-M4(DeepSwiGLUV3-LN)   : 0.170
+  * V13-M5(DCNv3-LN)          : 0.005
+  * V13-M6(ResMultiDAE-TTA)   : 0.075
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v13_greedy.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,25]
+2    27014   [22,15,45,60,83]
+3    27015   [83,69,45,80,22]
+4    27016   [22,281,77,45,0]

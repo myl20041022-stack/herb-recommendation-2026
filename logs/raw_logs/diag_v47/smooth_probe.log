@@ -1,0 +1,52 @@
+﻿
+===== forward_0 rows 13506..20258 =====
+base F1=0.21996
+  tau=  8 p=1.0 minsim=0.0 strength=0.2 -> 0.22295 (+0.00299)
+  tau=  8 p=1.0 minsim=0.34 strength=0.2 -> 0.22172 (+0.00177)
+  tau=  8 p=3.0 minsim=0.0 strength=0.2 -> 0.22186 (+0.00191)
+  tau=  8 p=3.0 minsim=0.34 strength=0.2 -> 0.22137 (+0.00141)
+  tau= 24 p=1.0 minsim=0.0 strength=0.2 -> 0.22272 (+0.00276)
+  tau= 24 p=1.0 minsim=0.34 strength=0.2 -> 0.22145 (+0.00150)
+  tau= 24 p=3.0 minsim=0.0 strength=0.2 -> 0.22186 (+0.00191)
+  tau= 24 p=3.0 minsim=0.34 strength=0.2 -> 0.22111 (+0.00116)
+  tau= 64 p=1.0 minsim=0.0 strength=0.2 -> 0.22271 (+0.00275)
+  tau= 64 p=1.0 minsim=0.34 strength=0.2 -> 0.22159 (+0.00163)
+  tau= 64 p=3.0 minsim=0.0 strength=0.2 -> 0.22161 (+0.00165)
+  tau= 64 p=3.0 minsim=0.34 strength=0.2 -> 0.22111 (+0.00115)
+  tau= 24 p=3.0 minsim=0.0 strength=0.05 -> 0.22057 (+0.00062)
+  tau= 24 p=3.0 minsim=0.0 strength=0.1 -> 0.22127 (+0.00132)
+  tau= 24 p=3.0 minsim=0.0 strength=0.3 -> 0.22197 (+0.00202)
+  tau= 24 p=3.0 minsim=0.0 strength=0.5 -> 0.22169 (+0.00174)
+  tau= 64 p=3.0 minsim=0.0 strength=0.05 -> 0.22059 (+0.00063)
+  tau= 64 p=3.0 minsim=0.0 strength=0.1 -> 0.22131 (+0.00136)
+  tau= 64 p=3.0 minsim=0.0 strength=0.3 -> 0.22204 (+0.00209)
+  tau= 64 p=3.0 minsim=0.0 strength=0.5 -> 0.22160 (+0.00164)
+BEST delta +0.00299 cfg={'tau': 8, 'p_sim': 1.0, 'min_sim': 0.0, 'strength': 0.2}
+  stratum single: 0.21229 -> 0.21421 (+0.00192) n=4874
+  stratum multi: 0.23984 -> 0.24561 (+0.00577) n=1879
+
+===== forward_1 rows 20259..27011 =====
+base F1=0.22495
+  tau=  8 p=1.0 minsim=0.0 strength=0.2 -> 0.22636 (+0.00141)
+  tau=  8 p=1.0 minsim=0.34 strength=0.2 -> 0.22535 (+0.00040)
+  tau=  8 p=3.0 minsim=0.0 strength=0.2 -> 0.22583 (+0.00088)
+  tau=  8 p=3.0 minsim=0.34 strength=0.2 -> 0.22505 (+0.00010)
+  tau= 24 p=1.0 minsim=0.0 strength=0.2 -> 0.22613 (+0.00118)
+  tau= 24 p=1.0 minsim=0.34 strength=0.2 -> 0.22514 (+0.00019)
+  tau= 24 p=3.0 minsim=0.0 strength=0.2 -> 0.22573 (+0.00077)
+  tau= 24 p=3.0 minsim=0.34 strength=0.2 -> 0.22521 (+0.00026)
+  tau= 64 p=1.0 minsim=0.0 strength=0.2 -> 0.22626 (+0.00131)
+  tau= 64 p=1.0 minsim=0.34 strength=0.2 -> 0.22530 (+0.00035)
+  tau= 64 p=3.0 minsim=0.0 strength=0.2 -> 0.22587 (+0.00092)
+  tau= 64 p=3.0 minsim=0.34 strength=0.2 -> 0.22538 (+0.00042)
+  tau= 24 p=3.0 minsim=0.0 strength=0.05 -> 0.22549 (+0.00054)
+  tau= 24 p=3.0 minsim=0.0 strength=0.1 -> 0.22569 (+0.00073)
+  tau= 24 p=3.0 minsim=0.0 strength=0.3 -> 0.22626 (+0.00131)
+  tau= 24 p=3.0 minsim=0.0 strength=0.5 -> 0.22616 (+0.00120)
+  tau= 64 p=3.0 minsim=0.0 strength=0.05 -> 0.22555 (+0.00060)
+  tau= 64 p=3.0 minsim=0.0 strength=0.1 -> 0.22559 (+0.00063)
+  tau= 64 p=3.0 minsim=0.0 strength=0.3 -> 0.22639 (+0.00144)
+  tau= 64 p=3.0 minsim=0.0 strength=0.5 -> 0.22627 (+0.00132)
+BEST delta +0.00144 cfg={'tau': 64, 'p_sim': 3.0, 'min_sim': 0.0, 'strength': 0.3}
+  stratum single: 0.21354 -> 0.21403 (+0.00049) n=4669
+  stratum multi: 0.25052 -> 0.25408 (+0.00356) n=2084

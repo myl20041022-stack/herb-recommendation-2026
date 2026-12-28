@@ -1,0 +1,72 @@
+﻿V28 retrieval reproduction check
+  test: saved submission identical=True
+  oof: stage1 F1=0.24220 rerank F1=0.24226
+
+OOF reference (nested) = 0.24226
+boost offset C=8.09
+
+=== OOF variant floor-2.0 pre-smoothing F1=0.24226 ===
+  tau= 4 strength=0.10 -> 0.24386 (+0.00160)
+  tau= 4 strength=0.20 -> 0.24457 (+0.00231)
+  tau= 4 strength=0.30 -> 0.24417 (+0.00191)
+  tau= 8 strength=0.10 -> 0.24359 (+0.00132)
+  tau= 8 strength=0.20 -> 0.24399 (+0.00173)
+  tau= 8 strength=0.30 -> 0.24326 (+0.00100)
+  tau=16 strength=0.10 -> 0.24328 (+0.00101)
+  tau=16 strength=0.20 -> 0.24328 (+0.00102)
+  tau=16 strength=0.30 -> 0.24199 (-0.00027)
+  tau=24 strength=0.10 -> 0.24302 (+0.00076)
+  tau=24 strength=0.20 -> 0.24293 (+0.00066)
+  tau=24 strength=0.30 -> 0.24145 (-0.00081)
+
+=== OOF variant floor-1.5 pre-smoothing F1=0.24226 ===
+  tau= 4 strength=0.10 -> 0.24373 (+0.00147)
+  tau= 4 strength=0.20 -> 0.24446 (+0.00219)
+  tau= 4 strength=0.30 -> 0.24460 (+0.00234)
+  tau= 8 strength=0.10 -> 0.24337 (+0.00111)
+  tau= 8 strength=0.20 -> 0.24381 (+0.00155)
+  tau= 8 strength=0.30 -> 0.24398 (+0.00172)
+  tau=16 strength=0.10 -> 0.24318 (+0.00092)
+  tau=16 strength=0.20 -> 0.24324 (+0.00098)
+  tau=16 strength=0.30 -> 0.24310 (+0.00084)
+  tau=24 strength=0.10 -> 0.24299 (+0.00073)
+  tau=24 strength=0.20 -> 0.24293 (+0.00066)
+  tau=24 strength=0.30 -> 0.24242 (+0.00016)
+
+=== OOF variant boost pre-smoothing F1=0.24226 ===
+  tau= 4 strength=0.10 -> 0.24427 (+0.00201)
+  tau= 4 strength=0.20 -> 0.24168 (-0.00058)
+  tau= 4 strength=0.30 -> 0.23507 (-0.00719)
+  tau= 8 strength=0.10 -> 0.24371 (+0.00144)
+  tau= 8 strength=0.20 -> 0.24069 (-0.00158)
+  tau= 8 strength=0.30 -> 0.23296 (-0.00930)
+  tau=16 strength=0.10 -> 0.24301 (+0.00074)
+  tau=16 strength=0.20 -> 0.23924 (-0.00302)
+  tau=16 strength=0.30 -> 0.23054 (-0.01172)
+  tau=24 strength=0.10 -> 0.24266 (+0.00039)
+  tau=24 strength=0.20 -> 0.23839 (-0.00387)
+  tau=24 strength=0.30 -> 0.22922 (-0.01304)
+
+=== OOF variant stage1_only pre-smoothing F1=0.24220 ===
+  tau= 4 strength=0.10 -> 0.24449 (+0.00229)
+  tau= 4 strength=0.20 -> 0.24459 (+0.00239)
+  tau= 4 strength=0.30 -> 0.24213 (-0.00007)
+  tau= 8 strength=0.10 -> 0.24396 (+0.00176)
+  tau= 8 strength=0.20 -> 0.24354 (+0.00134)
+  tau= 8 strength=0.30 -> 0.24065 (-0.00156)
+  tau=16 strength=0.10 -> 0.24348 (+0.00127)
+  tau=16 strength=0.20 -> 0.24262 (+0.00042)
+  tau=16 strength=0.30 -> 0.23927 (-0.00293)
+  tau=24 strength=0.10 -> 0.24319 (+0.00099)
+  tau=24 strength=0.20 -> 0.24219 (-0.00001)
+  tau=24 strength=0.30 -> 0.23841 (-0.00379)
+
+=== TEST smoothing ===
+  tau=8 strength=0.10: changed sets=2356/6753 (34.89%)
+    Top10 share=64.83% distinct=195
+  tau=8 strength=0.20: changed sets=3786/6753 (56.06%)
+    Top10 share=69.79% distinct=187
+  tau=8 strength=0.30: changed sets=4804/6753 (71.14%)
+    Top10 share=74.72% distinct=171
+saved /home/lmy/projects/Herb_Recommendation_2026/result/v42/submission_v42_smooth_s01.csv
+saved /home/lmy/projects/Herb_Recommendation_2026/result/v42/submission_v42_smooth_s02.csv

@@ -1,0 +1,18 @@
+运行设备: cuda | 启动 V80 (V36 零平滑 BGE-Large 两路，去掉测试伪标签蒸馏)...
+BGE-Large: sym (391, 1024) | herb (805, 1024)
+双标尺 | 训练 mean_sym_id 58.28 -> 加权 63.80 (测试 63.80)
+零平滑特征维度: 2676
+  Fold 1/5 [M1-DCN] 标尺A=0.23805 标尺B=0.23840 (61s)
+  Fold 1/5 [M2-SwiGLU] 标尺A=0.23890 标尺B=0.23934 (122s)
+  Fold 2/5 [M1-DCN] 标尺A=0.23840 标尺B=0.23814 (35s)
+  Fold 2/5 [M2-SwiGLU] 标尺A=0.24044 标尺B=0.24054 (78s)
+  Fold 3/5 [M1-DCN] 标尺A=0.23417 标尺B=0.23432 (37s)
+  Fold 3/5 [M2-SwiGLU] 标尺A=0.23472 标尺B=0.23483 (81s)
+  Fold 4/5 [M1-DCN] 标尺A=0.23726 标尺B=0.23767 (36s)
+  Fold 4/5 [M2-SwiGLU] 标尺A=0.23749 标尺B=0.23815 (79s)
+  Fold 5/5 [M1-DCN] 标尺A=0.23632 标尺B=0.23654 (37s)
+  Fold 5/5 [M2-SwiGLU] 标尺A=0.23856 标尺B=0.23879 (82s)
+
+>>> [V80-M1 零平滑 BGE-Large-DCN 无KD] 标尺A: 0.23684 | 标尺B: 0.23701
+>>> [V80-M2 零平滑 BGE-Large-SwiGLU 无KD] 标尺A: 0.23802 | 标尺B: 0.23833
+[V80] saved clean matrices; exiting before legacy blending

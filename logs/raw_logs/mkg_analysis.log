@@ -1,0 +1,45 @@
+=== 1. nodes.tsv 节点类型分布 ===
+总节点数: 369912
+  xref                    124,134
+  compound                123,647
+  cui                      55,981
+  target                   19,700
+  icd11                    18,444
+  cpm                       8,977
+  herb                      6,207
+  species                   4,810
+  mesh                      4,140
+  doid                      2,038
+  tcmt                      1,810
+  medicinal_property           23
+  node_type                     1
+
+=== 2. edges.tsv 关系类型分布（全量流式）===
+  已扫描 10,000,000 行, 11 种关系, 耗时 20s
+  已扫描 20,000,000 行, 16 种关系, 耗时 34s
+  已扫描 30,000,000 行, 16 种关系, 耗时 48s
+  已扫描 40,000,000 行, 17 种关系, 耗时 63s
+
+总边数: 48,849,794 | 关系类型数: 18
+
+Top 40 关系类型:
+  mesh_targets_gene                      24,097,586   e.g. [('mesh:D000008', 'target:1'), ('mesh:D015746', 'target:1')]
+  predicted_targets                       7,551,198   e.g. [('compound:AAACGARPLFRPEK-MQRLOZBDSA-N', 'target:13'), ('compound:AAACGARPLFRPEK-MQRLOZBDSA-N', 'target:23')]
+  ppi                                     6,879,008   e.g. [('target:1', 'target:2'), ('target:1', 'target:12')]
+  doid_targets_gene                       6,522,131   e.g. [('doid:DOID:0050959', 'target:6315'), ('doid:DOID:1441', 'target:6315')]
+  targets                                 2,175,154   e.g. [('compound:LYGQOCVESZDBMV-UHFFFAOYSA-N', 'target:51166'), ('compound:OETBHDOEBPITJA-UHFFFAOYSA-N', 'target:51166')]
+  cui_targets_gene                          575,153   e.g. [('cui:C1260880', 'target:5327'), ('cui:C1260880', 'target:5328')]
+  species_contains_compound                 426,305   e.g. [('species:2708', 'compound:AAWZDTNXLSGCEK-LNVDRNJUSA-N'), ('species:2708', 'compound:AAWZDTNXLSGCEK-UHFFFAOYSA-N')]
+  contains_compound                         226,589   e.g. [('herb:CHP00003', 'compound:BDJJRCFSZXNBSM-UHFFFAOYSA-N'), ('herb:CHP00003', 'compound:BOPIMTNSYWYZOC-ILWWEHDPSA-N')]
+  has_external_id                           134,190   e.g. [('compound:LYGQOCVESZDBMV-UHFFFAOYSA-N', 'xref:TTD:T82668'), ('compound:OETBHDOEBPITJA-UHFFFAOYSA-N', 'xref:TTD:T82668')]
+  contains_herb                              74,084   e.g. [('cpm:CPM00001', 'herb:CHP03791'), ('cpm:CPM00001', 'herb:CHP01118')]
+  associated_with_icd11                      69,431   e.g. [('cpm:CPM00009', 'icd11:1F68.1'), ('cpm:CPM00009', 'icd11:1F71')]
+  mapped_to_cui                              65,758   e.g. [('icd11:1A00', 'cui:C0008354'), ('icd11:1A00', 'cui:C0086768')]
+  has_medicinal_property                     23,517   e.g. [('herb:CHP00001', 'medprop:baec406176e7'), ('herb:CHP00001', 'medprop:926b3a52222c')]
+  has_terminology                            11,185   e.g. [('cpm:CPM00494', 'tcmt:TCMT00007'), ('cpm:CPM02886', 'tcmt:TCMT00007')]
+  mapped_to_mesh                              6,853   e.g. [('icd11:MD81.3', 'mesh:D000006'), ('icd11:MG3Z', 'mesh:D015746')]
+  originates_from_species                     6,848   e.g. [('herb:CHP00001', 'species:118749'), ('herb:CHP00002', 'species:401875')]
+  mapped_to_doid                              4,803   e.g. [('icd11:5C81.1', 'doid:DOID:1386'), ('icd11:JA40.0', 'doid:DOID:9667')]
+  relation                                        1   e.g. [('source_id', 'target_id')]
+
+总耗时 82s

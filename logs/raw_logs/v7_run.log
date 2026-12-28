@@ -1,0 +1,53 @@
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  项目目录: /home/lmy/projects/Herb_Recommendation_2026
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+user_features 列: ['user_id', 'symptom_ids']
+items 列: ['item_id', 'herb_name']
+symptoms 列: ['symptom_id', 'symptom_name']
+
+==================== Fold 1/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.23328
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.23714
+[M3 - LightGCN-Trans-LN]     F1@5: 0.23115
+[M4 - LightGCN-SwiGLU]       F1@5: 0.23574  (耗时: 237.3s)
+
+==================== Fold 2/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.24112
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.24164
+[M3 - LightGCN-Trans-LN]     F1@5: 0.23625
+[M4 - LightGCN-SwiGLU]       F1@5: 0.24023  (耗时: 182.2s)
+
+==================== Fold 3/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.23480
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.23536
+[M3 - LightGCN-Trans-LN]     F1@5: 0.22944
+[M4 - LightGCN-SwiGLU]       F1@5: 0.23504  (耗时: 160.0s)
+
+==================== Fold 4/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.23094
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.23306
+[M3 - LightGCN-Trans-LN]     F1@5: 0.22943
+[M4 - LightGCN-SwiGLU]       F1@5: 0.23771  (耗时: 237.9s)
+
+==================== Fold 5/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.23357
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.23747
+[M3 - LightGCN-Trans-LN]     F1@5: 0.23242
+[M4 - LightGCN-SwiGLU]       F1@5: 0.23761  (耗时: 209.2s)
+
+==================== V7 5-Fold OOF 总结 ====================
+>>> OOF M1 (Ridge+BGE)            : 0.23474
+>>> OOF M2 (LightGCN-Trans-ASL)   : 0.23693
+>>> OOF M3 (LightGCN-Trans-LN)    : 0.23174
+>>> OOF M4 (LightGCN-SwiGLU)      : 0.23726
+>>> Best 4-Model Ensemble (w=[0.047, 0.043, 0.263, 0.647]) OOF F1@5: 0.24020
+>>> After Empirical Bayes Shrinkage (tau=5.0) OOF F1@5: 0.25011
+
+全部完成！总耗时: 1659.6s，已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v7.csv
+   user_id           item_ids
+0    27012  [22,71,50,197,75]
+1    27013     [0,2,39,25,26]
+2    27014  [22,15,45,83,112]
+3    27015  [83,69,100,45,80]
+4    27016   [22,281,45,77,0]

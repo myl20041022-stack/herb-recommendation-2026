@@ -1,0 +1,4 @@
+﻿V52 baseline stage1=0.24411 LR0.1=0.23974
+A: v26-M1dl->M2                stage1=0.24421 (+0.00011) LR0.1=+0.00009 exp_w=+0.00007 changed=244 top10=59.73%
+B: v26-M1dl->M3                stage1=0.24354 (-0.00056) LR0.1=-0.00079 exp_w=-0.00028 changed=511 top10=60.35%
+C: v26-M1dedup->M2             stage1=0.24411 (+0.00000) LR0.1=-0.00013 exp_w=+0.00004 changed=369 top10=59.65%

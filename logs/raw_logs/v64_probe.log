@@ -1,0 +1,10 @@
+M=18 oof_all=1.46 GiB
+=== base transforms (fixed V28 weights, no re-search) ===
+/mnt/d/dsh_work/web/Herb_Recommendation_2026/v64_base_transform_probe.py:53: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+  raw^1.00: stage1 OOF=0.24407
+  raw^1.05 (current): stage1 OOF=0.24411
+  query_norm(raw^1.05) fixed weights: stage1 OOF=0.24410
+  per-row rank(raw^1.05) fixed weights: stage1 OOF=0.24292
+  per-row minmax(raw^1.05) fixed weights: stage1 OOF=0.24391
+done in 35.2s

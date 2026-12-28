@@ -1,0 +1,35 @@
+=== 原始表字段检查 ===
+user_features 列: ['user_id', 'symptom_ids']
+items         列: ['item_id', 'herb_name']
+symptoms      列: ['symptom_id', 'symptom_name']
+train_inter   列: ['user_id', 'item_id']
+test          列: ['user_id', 'symptom_ids']
+items 样例:
+    item_id herb_name
+0        0        麝香
+1        1        乳香
+2        2        朱砂
+symptoms 样例:
+    symptom_id symptom_name
+0           0           瘰疬
+1           1         无名肿毒
+2           2          大便溏
+
+模型池 M=15 | oof_raw 1.22 GiB
+
+=== Softmax 温度缩放融合扫描 ===
+/home/lmy/projects/Herb_Recommendation_2026/run_step1_softmax.py:60: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+temp=0.5 | sm_alpha=0.00 | p=1.02 | 嵌套 5-Fold OOF F1@5: 0.24200
+temp=0.5 | sm_alpha=0.00 | p=1.05 | 嵌套 5-Fold OOF F1@5: 0.24218
+temp=0.5 | sm_alpha=0.15 | p=1.02 | 嵌套 5-Fold OOF F1@5: 0.24153
+temp=0.5 | sm_alpha=0.15 | p=1.05 | 嵌套 5-Fold OOF F1@5: 0.24190
+temp=0.5 | sm_alpha=0.30 | p=1.02 | 嵌套 5-Fold OOF F1@5: 0.24170
+temp=0.5 | sm_alpha=0.30 | p=1.05 | 嵌套 5-Fold OOF F1@5: 0.24188
+temp=0.5 | sm_alpha=0.45 | p=1.02 | 嵌套 5-Fold OOF F1@5: 0.24149
+temp=0.5 | sm_alpha=0.45 | p=1.05 | 嵌套 5-Fold OOF F1@5: 0.24192
+temp=0.7 | sm_alpha=0.15 | p=1.02 | 嵌套 5-Fold OOF F1@5: 0.24176
+temp=0.7 | sm_alpha=0.15 | p=1.05 | 嵌套 5-Fold OOF F1@5: 0.24213
+temp=0.7 | sm_alpha=0.30 | p=1.02 | 嵌套 5-Fold OOF F1@5: 0.24167
+temp=0.7 | sm_alpha=0.30 | p=1.05 | 嵌套 5-Fold OOF F1@5: 0.24175
+temp=0.7 | sm_alpha=0.45 | p=1.02 | 嵌套 5-Fold OOF F1@5: 0.24194

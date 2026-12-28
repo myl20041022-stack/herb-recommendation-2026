@@ -1,0 +1,20 @@
+﻿
+===== forward_0 rows 13506..20258 =====
+  weight ESS: C0.01=6557 C0.1=5001 C1=2163
+  uniform            seeds=3 unweighted=0.21710 W0.01=0.21605 W0.1=0.21356 W1=0.20944
+  rec3000            seeds=3 unweighted=0.20405 W0.01=0.20341 W0.1=0.20135 W1=0.19871
+  rec6000            seeds=3 unweighted=0.21413 W0.01=0.21318 W0.1=0.21043 W1=0.20545
+  rec12000           seeds=3 unweighted=0.21512 W0.01=0.21412 W0.1=0.21106 W1=0.20573
+  imp0.5             seeds=3 unweighted=0.21765 W0.01=0.21637 W0.1=0.21334 W1=0.20857
+  imp1.0             seeds=3 unweighted=0.21828 W0.01=0.21700 W0.1=0.21382 W1=0.20889
+  recimp_6000_0.5    seeds=3 unweighted=0.21391 W0.01=0.21285 W0.1=0.20986 W1=0.20536
+
+===== forward_1 rows 20259..27011 =====
+  weight ESS: C0.01=6585 C0.1=5456 C1=3086
+  uniform            seeds=3 unweighted=0.22175 W0.01=0.22043 W0.1=0.21770 W1=0.21444
+  rec3000            seeds=3 unweighted=0.20597 W0.01=0.20501 W0.1=0.20235 W1=0.19927
+  rec6000            seeds=3 unweighted=0.21678 W0.01=0.21578 W0.1=0.21362 W1=0.21208
+  rec12000           seeds=3 unweighted=0.21988 W0.01=0.21874 W0.1=0.21606 W1=0.21289
+  imp0.5             seeds=3 unweighted=0.22207 W0.01=0.22064 W0.1=0.21754 W1=0.21386
+  imp1.0             seeds=3 unweighted=0.22232 W0.01=0.22099 W0.1=0.21805 W1=0.21433
+  recimp_6000_0.5    seeds=3 unweighted=0.21784 W0.01=0.21650 W0.1=0.21351 W1=0.21075

@@ -1,0 +1,25 @@
+=== OOF ===
+V55: stage1=0.24411 LR0.1=0.23974 | rerank=0.24439 LR0.1=0.24004 avg_alpha=0.140 alphas=[0.14000000059604645, 0.14000000059604645, 0.14000000059604645, 0.14000000059604645, 0.14000000059604645]
+V72: stage1=0.24505 LR0.1=0.24098 | rerank=0.24500 LR0.1=0.24089 avg_alpha=0.092 alphas=[0.14000000059604645, 0.05999999865889549, 0.05999999865889549, 0.05999999865889549, 0.14000000059604645]
+V72b: stage1=0.24449 LR0.1=0.24021 | rerank=0.24461 LR0.1=0.24038 avg_alpha=0.120 alphas=[0.11999999731779099, 0.11999999731779099, 0.11999999731779099, 0.11999999731779099, 0.11999999731779099]
+
+V72 vs V55 rerank delta=+0.00062
+  single: -0.00028
+  multi: +0.00280
+
+V72b vs V55 rerank delta=+0.00022
+  single: -0.00014
+  multi: +0.00111
+V72 exposure-weighted expected test delta=+0.00053
+V72b exposure-weighted expected test delta=+0.00022
+
+=== test ===
+V55: top10=59.61% distinct=215
+V72: top10=60.60% distinct=221
+V72b: top10=60.06% distinct=217
+V72 vs V55 changed 1540/6753 (22.80%)
+V72b vs V55 changed 492/6753 (7.29%)
+submission_v72_stage1.csv: rows=6753 valid=True
+submission_v72_rerank.csv: rows=6753 valid=True
+submission_v72b_stage1.csv: rows=6753 valid=True
+submission_v72b_rerank.csv: rows=6753 valid=True

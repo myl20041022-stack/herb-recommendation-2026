@@ -1,0 +1,17 @@
+运行设备: cuda | LightGBM 可用: True
+共享字符词表维度: 709
+用户侧无额外特征列（仅 user_id / symptom_ids）
+EASE 输入维度 D_x=1613
+>>> Joint-EASE^R (lambda= 15.0) 5-Fold OOF F1@5: 0.22243
+>>> Joint-EASE^R (lambda= 45.0) 5-Fold OOF F1@5: 0.22279
+>>> Joint-EASE^R (lambda=110.0) 5-Fold OOF F1@5: 0.22302
+模型池 M=18 | oof_all 1.46 GiB
+>>> 一阶段 18 路池 (+多尺度 EASE^R) 嵌套 OOF F1@5: 0.24218 (耗时 112.0s)
+Fold 1/5 三家族重排器训练完成 (耗时 93.7s)
+Fold 2/5 三家族重排器训练完成 (耗时 91.5s)
+Fold 3/5 三家族重排器训练完成 (耗时 100.7s)
+Fold 4/5 三家族重排器训练完成 (耗时 104.6s)
+Fold 5/5 三家族重排器训练完成 (耗时 108.4s)
+
+>>> V22 严格嵌套 5-Fold OOF F1@5: 0.24244 (各折选中 alpha: [0.18, 0.18, 0.18, 0.18, 0.18] | V21 最佳: 0.24230) | 总耗时: 616.6s
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v22.csv

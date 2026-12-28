@@ -1,0 +1,46 @@
+运行设备: cuda
+  fold 1 seed 42: best_epoch_f1=0.22960 (236s)
+  fold 1 seed 2026: best_epoch_f1=0.22991 (449s)
+  fold 1 seed 777: best_epoch_f1=0.23116 (714s)
+Fold 1/5 | [HerbQuery-CrossAttn] F1@5: 0.23264 (耗时: 713.6s)
+  fold 2 seed 42: best_epoch_f1=0.23665 (255s)
+  fold 2 seed 2026: best_epoch_f1=0.23638 (520s)
+  fold 2 seed 777: best_epoch_f1=0.23648 (744s)
+Fold 2/5 | [HerbQuery-CrossAttn] F1@5: 0.23854 (耗时: 744.0s)
+  fold 3 seed 42: best_epoch_f1=0.23042 (255s)
+  fold 3 seed 2026: best_epoch_f1=0.23192 (520s)
+  fold 3 seed 777: best_epoch_f1=0.23093 (704s)
+Fold 3/5 | [HerbQuery-CrossAttn] F1@5: 0.23230 (耗时: 704.0s)
+  fold 4 seed 42: best_epoch_f1=0.23073 (246s)
+  fold 4 seed 2026: best_epoch_f1=0.22913 (500s)
+  fold 4 seed 777: best_epoch_f1=0.23002 (766s)
+Fold 4/5 | [HerbQuery-CrossAttn] F1@5: 0.23183 (耗时: 766.3s)
+  fold 5 seed 42: best_epoch_f1=0.23335 (266s)
+  fold 5 seed 2026: best_epoch_f1=0.23262 (531s)
+  fold 5 seed 777: best_epoch_f1=0.23315 (776s)
+Fold 5/5 | [HerbQuery-CrossAttn] F1@5: 0.23510 (耗时: 775.8s)
+
+>>> V17 (HerbQuery-CrossAttn) 5-Fold OOF F1@5: 0.23409
+
+模型池大小 M = 19 | oof_all (19, 27012, 805) (1.54 GiB)
+Power=1.02 | 19模型池嵌套 5-Fold OOF F1@5: 0.24184
+Power=1.05 | 19模型池嵌套 5-Fold OOF F1@5: 0.24177
+Power=1.08 | 19模型池嵌套 5-Fold OOF F1@5: 0.24153
+
+>>> 最终最优嵌套 OOF F1@5: 0.24184 (power=1.02 | 原最佳: 0.24218)
+  * v12b-M3     : 0.007
+  * v12b-M4     : 0.110
+  * v12b-M5     : 0.073
+  * v12b-M6     : 0.160
+  * v13-M2      : 0.007
+  * v13-M3      : 0.020
+  * v13-M4      : 0.073
+  * v13-M6      : 0.073
+  * v15-M1      : 0.157
+  * v15-M2      : 0.013
+  * v15-M3      : 0.100
+  * v16-M1      : 0.030
+  * v16-M2      : 0.083
+  * v16-M3      : 0.077
+  * v17-M1      : 0.010
+全部完成！总耗时: 3861.9s | 已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v17.csv

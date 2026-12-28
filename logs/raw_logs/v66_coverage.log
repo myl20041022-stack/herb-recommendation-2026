@@ -1,0 +1,14 @@
+train distinct symptoms: 374 of 390
+unseen symptoms: [374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389]
+symptom support quantiles [0.0000e+00 1.0000e+00 3.0000e+00 1.1000e+01 8.7250e+01 5.2685e+02
+ 2.7120e+03]
+symptoms with support <= 5: 142 ==0: 16
+test users all symptoms seen in train: 0.9967
+test users with at least one rare (support<=5) symptom: 0.0324
+min support quantiles (test users) [   0.   10.   21.  108.  256.  655. 2712.]
+test users with min support <=5: 0.03243003109729009
+test users with min support <=20: 0.09595735228787206
+train users with min support <=5: 0.01092107211609655
+train users with min support <=20: 0.04705316155782615
+test distinct symptoms: 302
+test symptoms with train support <=5: [346, 194, 182, 319, 224, 174, 124, 374, 342, 248, 261, 365, 375, 206, 247, 360, 301, 241, 339, 280, 358, 376, 219, 197, 175, 355, 255, 341, 377, 178] count 72

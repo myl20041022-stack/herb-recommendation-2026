@@ -1,0 +1,14 @@
+运行设备: cuda | 启动 V62（V55 底座/特征/alpha 上限 0.14 不变，重排器 5 种子平均）...
+共享字符词表维度: 709
+模型池 M=18 | oof_all 1.46 GiB
+V52 固定 V28 权重 + V51底座/V15S2S3去重 OOF F1@5: 0.24411 (耗时 12.6s)
+Fold 1/5 完成 (耗时 11.7s)
+Fold 2/5 完成 (耗时 11.5s)
+Fold 3/5 完成 (耗时 15.3s)
+Fold 4/5 完成 (耗时 18.9s)
+Fold 5/5 完成 (耗时 21.3s)
+>>> V62 重排 严格嵌套 5-Fold OOF F1@5: 0.24438 (各折选中 alpha: [0.14, 0.14, 0.14, 0.14, 0.14] | V21 线上最佳: 0.24230) | 总耗时: 96.4s
+已保存 V62 分数矩阵: /home/lmy/projects/Herb_Recommendation_2026/result/v62/v62_scores.npz | avg_alpha=0.14
+已保存 V62 候选:
+  1. /home/lmy/projects/Herb_Recommendation_2026/result/v62/submission_v62_stage1.csv 
+  2. /home/lmy/projects/Herb_Recommendation_2026/result/v62/submission_v62_rerank.csv

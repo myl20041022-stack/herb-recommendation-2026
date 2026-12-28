@@ -1,0 +1,12 @@
+﻿unweighted V28 OOF F1 = 0.24226
+NB weights: mean=1.00 max=1186.59 ESS=355
+weighted V28 OOF F1 = 0.22298
+  1-10     train_mass=0.017 test_mass=0.034 n=658 F1=0.26226 wF1=0.11785
+  11-50    train_mass=0.048 test_mass=0.081 n=1778 F1=0.25732 wF1=0.22964
+  51-200   train_mass=0.189 test_mass=0.223 n=6394 F1=0.24230 wF1=0.23883
+  201-1000 train_mass=0.502 test_mass=0.428 n=13056 F1=0.23771 wF1=0.23334
+  >=1001   train_mass=0.244 test_mass=0.232 n=5126 F1=0.24602 wF1=0.24652
+LR C=0.01: AUC-ish mean p_test=0.485 w2 ESS=24266 weighted F1=0.23997
+LR C=0.1: AUC-ish mean p_test=0.472 w2 ESS=13679 weighted F1=0.23680
+LR C=1.0: AUC-ish mean p_test=0.466 w2 ESS=6856 weighted F1=0.23376
+V28 stage1 unweighted=0.24220 NB-weighted=0.22295

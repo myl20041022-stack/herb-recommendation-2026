@@ -1,0 +1,25 @@
+﻿overall 0.24226 -> 0.24449 (+0.00223)
+
+by user_id block:
+  block0: 0.23613 -> 0.23867 (+0.00253)
+  block1: 0.25513 -> 0.25685 (+0.00172)
+  block2: 0.23678 -> 0.23947 (+0.00268)
+  block3: 0.24101 -> 0.24299 (+0.00199)
+
+by strata:
+  single                 n=19143 0.22798 -> 0.22847 (+0.00049)
+  multi                  n= 7869 0.27701 -> 0.28347 (+0.00646)
+  rare minfreq<50        n= 2436 0.25865 -> 0.26294 (+0.00428)
+  mid 50-500             n=13010 0.24530 -> 0.24860 (+0.00330)
+  common>=500            n=11566 0.23539 -> 0.23599 (+0.00060)
+  symptom set seen once  n= 2493 0.25731 -> 0.25516 (-0.00215)
+  seen 2-10              n= 4288 0.28453 -> 0.29546 (+0.01093)
+  seen >=11              n=20231 0.23145 -> 0.23238 (+0.00093)
+
+test changed rows 2255/6753 (33.39%)
+  changed rows: single 50.6% multi 49.4%
+  all test rows: single 65.6% multi 34.4%
+  submission_v47_stage1.csv: rows=6753 valid=True na=0
+    top10 share=56.81% distinct=254
+  submission_v47_rerank.csv: rows=6753 valid=True na=0
+    top10 share=56.85% distinct=254

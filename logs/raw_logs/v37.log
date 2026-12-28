@@ -1,0 +1,29 @@
+运行设备: cuda | CatBoost可用: True | 启动 V37 (纯交互BM25-KNN + 稀疏SLIM + 异构树重排)...
+共享字符词表维度: 709
+双标尺 | 训练 mean_sym_id 58.28 -> 加权 63.80 (测试 63.80)
+  Fold 1/5 [BM25] A=0.22602 B=0.22654 (1s)
+  Fold 1/5 [SLIM] A=0.19629 B=0.19597 (1s)
+  Fold 2/5 [BM25] A=0.23137 B=0.23147 (0s)
+  Fold 2/5 [SLIM] A=0.19909 B=0.19817 (1s)
+  Fold 3/5 [BM25] A=0.22775 B=0.22779 (0s)
+  Fold 3/5 [SLIM] A=0.20195 B=0.20148 (1s)
+  Fold 4/5 [BM25] A=0.22400 B=0.22472 (0s)
+  Fold 4/5 [SLIM] A=0.19885 B=0.19888 (1s)
+  Fold 5/5 [BM25] A=0.22636 B=0.22659 (0s)
+  Fold 5/5 [SLIM] A=0.20135 B=0.20076 (1s)
+
+>>> [V37-CF1 BM25-ItemKNN] 标尺A: 0.22710 | 标尺B: 0.22742 (耗时 6.9s)
+>>> [V37-CF2 Sparse-SLIM]   标尺A: 0.19951 | 标尺B: 0.19905
+
+模型池 M=20 | oof_all 1.62 GiB
+>>> [20路一阶段新底座] 标尺A: 0.24220 (原 0.24220) | 标尺B: 0.24270 (原 0.24270) | BM25/SLIM 权重: 0.000, 0.000
+  Fold 1/5 重排完成 (116s, CatBoost=True)
+  Fold 2/5 重排完成 (200s, CatBoost=True)
+  Fold 3/5 重排完成 (206s, CatBoost=True)
+  Fold 4/5 重排完成 (151s, CatBoost=True)
+  Fold 5/5 重排完成 (189s, CatBoost=True)
+
+>>> V37_rerank 严格嵌套双标尺 | 标尺A: 0.24228 (原 0.24226) | 标尺B: 0.24279 | 各折 alpha: [0.095, 0.095, 0.095, 0.095, 0.095] | 总耗时: 984.9s
+  stage1 集中度 Top10: 59.4% | 药材数 202
+  rerank 集中度 Top10: 59.5% | 药材数 199
+已保存: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v37_rerank.csv | 与 V28_rerank (0.192988) 共有 430/6753 名患者变化

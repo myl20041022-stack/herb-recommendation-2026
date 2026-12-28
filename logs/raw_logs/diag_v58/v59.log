@@ -1,0 +1,14 @@
+运行设备: cuda | 启动 V59 备用（V57 底座/特征/alpha 不变，LGBMRanker num_leaves=15）...
+共享字符词表维度: 709
+模型池 M=18 | oof_all 1.46 GiB
+V52 固定 V28 权重 + V51底座/V15S2S3去重 OOF F1@5: 0.24411 (耗时 24.4s)
+Fold 1/5 完成 (耗时 11.4s)
+Fold 2/5 完成 (耗时 10.7s)
+Fold 3/5 完成 (耗时 15.0s)
+Fold 4/5 完成 (耗时 16.3s)
+Fold 5/5 完成 (耗时 12.3s)
+>>> V57 重排 严格嵌套 5-Fold OOF F1@5: 0.24434 (各折选中 alpha: [0.3, 0.3, 0.22, 0.22, 0.22] | V21 线上最佳: 0.24230) | 总耗时: 100.6s
+已保存 V59 分数矩阵: /home/lmy/projects/Herb_Recommendation_2026/result/v59/v59_scores.npz | avg_alpha=0.252
+已保存 V59 候选:
+  1. /home/lmy/projects/Herb_Recommendation_2026/result/v59/submission_v59_stage1.csv 
+  2. /home/lmy/projects/Herb_Recommendation_2026/result/v59/submission_v59_rerank.csv

@@ -1,0 +1,23 @@
+train rows 27012 distinct combos 4092
+test rows 6753 distinct combos 1663
+train combos seen >=2 in train: 0.9077076854731231
+train combos also in test: 0.8061602250851474
+test combos also in train: 0.821116540796683
+test combos seen >=2 in test: 0.844365467199763
+test combos total count 1: 1051
+test combos total count 2-4: 411
+test combos total count >=5: 201
+
+test in-train fraction by symptom count:
+        mean  count
+ns                 
+1   0.991192   4428
+2   0.693247   1392
+3   0.291740    569
+4   0.092593    216
+5   0.042553     94
+6   0.041667     24
+7   0.000000     20
+8   0.000000      6
+
+combos with >=2 train rows: 1599, identical herb set in all rows: 408 (0.255)

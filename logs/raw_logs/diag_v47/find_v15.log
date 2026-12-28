@@ -1,0 +1,63 @@
+﻿=== py files with 15 ===
+run_v15_bagged.py
+run_v15_strat_fp32.py
+strat15.log
+v15_bagged.log
+=== grep v15/oof_v15 ===
+./run_v36.py
+./run_v27.py
+./run_v28.py
+./run_blend18_opt.py
+./run_fullpool.py
+./run_v15_strat_fp32.py
+./run_v20_rerank.py
+./run_v16.py
+./run_v17.py
+./run_v18.py
+./run_idea2_probe.py
+./run_step1_softmax.py
+./run_v32.py
+./run_v25.py
+./run_v36_rerank.py
+./run_v30.py
+./validate_temporal_split.py
+./replay_v28.py
+./run_v21.py
+./run_v37.py
+./run_v23.py
+./run_v31.py
+./run_v22.py
+./run_elite_cont.py
+./run_v26.py
+./run_v33.py
+./diag_f1.py
+./run_v29.py
+./run_v15_bagged.py
+./run_v35.py
+./run_v34.py
+./run_v24.py
+./run_v32_diag.py
+./run_v18_greedy_fp32.py
+./run_v39.py
+=== grep oof_v15 saves anywhere ===
+./run_v17.py:320:test_v15 = np.load(os.path.join(RESULT_DIR, "test_v15.npy"))
+./run_v17.py:321:te_teacher_z = 0.50 * test_v15[0] + 0.20 * test_v15[1] + 0.30 * test_v15[2]
+./run_v17.py:325:del test_v15, te_teacher_z, scaled
+./run_v26.py:470:test_v15 = np.load(os.path.join(RESULT_DIR, "test_v15.npy"))
+./run_v26.py:471:te_teacher_z = 0.50 * test_v15[0] + 0.20 * test_v15[1] + 0.30 * test_v15[2]
+./run_v26.py:475:del test_v15, te_teacher_z, scaled
+=== v14 names ===
+8:[M1 - DeepSwiGLUV4-TopKLoss]   F1@5: 0.23472
+9:[M2 - SetLightGCN-DCNv4-TopK]  F1@5: 0.23560
+10:[M3 - SetLightGCN-TransV4-ASL] F1@5: 0.23673
+11:[M4 - ResMultiDAE-BGELarge]    F1@5: 0.23551  (耗时: 234.6s)
+14:[M1 - DeepSwiGLUV4-TopKLoss]   F1@5: 0.24070
+15:[M2 - SetLightGCN-DCNv4-TopK]  F1@5: 0.23986
+16:[M3 - SetLightGCN-TransV4-ASL] F1@5: 0.24177
+17:[M4 - ResMultiDAE-BGELarge]    F1@5: 0.23970  (耗时: 218.6s)
+20:[M1 - DeepSwiGLUV4-TopKLoss]   F1@5: 0.23472
+21:[M2 - SetLightGCN-DCNv4-TopK]  F1@5: 0.23324
+22:[M3 - SetLightGCN-TransV4-ASL] F1@5: 0.23517
+23:[M4 - ResMultiDAE-BGELarge]    F1@5: 0.23408  (耗时: 192.1s)
+26:[M1 - DeepSwiGLUV4-TopKLoss]   F1@5: 0.23584
+27:[M2 - SetLightGCN-DCNv4-TopK]  F1@5: 0.23640

@@ -1,0 +1,10 @@
+V72 stage1             OOF=0.24505 LR0.1=0.24098
+V72 rerank a=0.00      OOF=0.24505 LR0.1=0.24098
+V72 rerank a=0.06      OOF=0.24508 LR0.1=0.24099
+V72 rerank a=0.10      OOF=0.24506 LR0.1=0.24094
+V72 rerank a=0.14      OOF=0.24507 LR0.1=0.24092
+V72 rerank a=0.20      OOF=0.24517 LR0.1=0.24100
+V72 rerank a=0.30      OOF=0.24523 LR0.1=0.24101
+V55 stage1 OOF=0.24411 LR0.1=0.23974
+stage1 changed vs V55: 1586
+rerank vs V72 stage1 changed: 24

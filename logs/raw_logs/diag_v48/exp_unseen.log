@@ -1,0 +1,33 @@
+﻿wsl.exe : wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+所在位置 行:1 字符: 146
++ ... WSL_UTF8=1; wsl.exe -d Ubuntu -- bash /mnt/d/dsh_work/web/Herb_Recomm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wsl: 检测到 localh...持 localhost 代理。:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+train 27012 | 平均 |G| 6.51
+fold1: 泄漏 0/5403
+fold2: 泄漏 0/5403
+
+======================================================================
+GroupKFold（未见症状组合）—— 对应测试集 50% 的难点样本
+======================================================================
+/mnt/d/Jupyter/Herb_Recommendation_2026/exp_unseen.py:74: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(d > 0, 2 * p * r / d, 0.0)))
+  1. 纯热门                : GroupKFold F1 0.17916 | 药材数   5 | Top10 100.0%
+  2. 症状级平均(基线)          : GroupKFold F1 0.21582 | 药材数 234 | Top10  72.8%
+  3. F1加权(temp=1.0)     : GroupKFold F1 0.21533 | 药材数 241 | Top10  71.6%
+  4. F1加权(temp=2.0)     : GroupKFold F1 0.21250 | 药材数 259 | Top10  67.1%
+  5. 朴素贝叶斯              : GroupKFold F1 0.20961 | 药材数 367 | Top10  83.2%
+  6. F1加权+NB(0.5)       : GroupKFold F1 0.21715 | 药材数 200 | Top10  72.7%
+  7. F1加权+NB(0.7)       : GroupKFold F1 0.21757 | 药材数 194 | Top10  73.1%
+
+======================================================================
+排序（GroupKFold = 未见组合场景，最接近测试难点）
+  7. F1加权+NB(0.7)       : 0.21757
+  6. F1加权+NB(0.5)       : 0.21715
+  2. 症状级平均(基线)          : 0.21582
+  3. F1加权(temp=1.0)     : 0.21533
+  4. F1加权(temp=2.0)     : 0.21250
+  5. 朴素贝叶斯              : 0.20961
+  1. 纯热门                : 0.17916

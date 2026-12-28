@@ -1,0 +1,15 @@
+运行设备: cuda | 启动 V72b（V55 底座 + V36 零平滑 BGE-Large 两路混合，w=0.10）...
+共享字符词表维度: 709
+模型池 M=18 | oof_all 1.46 GiB
+V52 固定 V28 权重 + V51底座/V15S2S3去重 OOF F1@5: 0.24411 (耗时 21.5s)
+V72b V55+V36(w=0.1) stage1 OOF F1@5: 0.24449 (耗时 22.5s)
+Fold 1/5 完成 (耗时 14.4s)
+Fold 2/5 完成 (耗时 12.7s)
+Fold 3/5 完成 (耗时 16.2s)
+Fold 4/5 完成 (耗时 12.3s)
+Fold 5/5 完成 (耗时 17.8s)
+>>> V72b 重排 严格嵌套 5-Fold OOF F1@5: 0.24461 (各折选中 alpha: [0.12, 0.12, 0.12, 0.12, 0.12] | V21 线上最佳: 0.24230) | 总耗时: 101.5s
+已保存 V72b 分数矩阵: /home/lmy/projects/Herb_Recommendation_2026/result/v72b/v72b_scores.npz | avg_alpha=0.12
+已保存 V72b 候选:
+  1. /home/lmy/projects/Herb_Recommendation_2026/result/v72b/submission_v72b_stage1.csv 
+  2. /home/lmy/projects/Herb_Recommendation_2026/result/v72b/submission_v72b_rerank.csv

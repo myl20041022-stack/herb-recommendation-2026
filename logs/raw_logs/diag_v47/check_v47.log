@@ -1,0 +1,39 @@
+﻿=== per-model OOF comparison (original vs dedup) ===
+
+v12b shape (6, 27012, 805) -> (6, 27012, 805)
+  M1: OOF 0.23480 -> 0.23480 (+0.00000)
+  M2: OOF 0.23711 -> 0.23728 (+0.00017)
+  M3: OOF 0.23611 -> 0.23544 (-0.00067)
+  M4: OOF 0.23873 -> 0.24200 (+0.00328)
+  M5: OOF 0.23803 -> 0.24112 (+0.00310)
+  M6: OOF 0.23871 -> 0.23877 (+0.00006)
+  mean across models: 0.23725 -> 0.23824 (+0.00099)
+
+v13 shape (6, 27012, 805) -> (6, 27012, 805)
+  M1: OOF 0.23380 -> 0.23380 (+0.00000)
+  M2: OOF 0.23688 -> 0.23686 (-0.00002)
+  M3: OOF 0.23521 -> 0.23555 (+0.00035)
+  M4: OOF 0.23888 -> 0.24163 (+0.00275)
+  M5: OOF 0.23667 -> 0.24079 (+0.00413)
+  M6: OOF 0.23845 -> 0.23808 (-0.00037)
+  mean across models: 0.23665 -> 0.23779 (+0.00114)
+
+v26 shape (3, 27012, 805) -> (3, 27012, 805)
+  M1: OOF 0.23656 -> 0.24081 (+0.00424)
+  M2: OOF 0.23883 -> 0.23911 (+0.00028)
+  M3: OOF 0.23927 -> 0.24305 (+0.00378)
+  mean across models: 0.23822 -> 0.24099 (+0.00277)
+
+=== V28 vs V47 pipeline ===
+V28 base stage1 nested: 0.24220
+V47 base stage1 nested: 0.24442
+V28 rerank nested:      0.03152 (candidate-only top5 needs candidate restriction)
+V28 nested candidate F1=0.24226 single=0.22798 multi=0.27701
+  LR0.1 weighted=0.23805
+V47 nested candidate F1=0.24449 single=0.22847 multi=0.28347
+  LR0.1 weighted=0.24078
+V28 TEST top10 share=59.43% distinct=202
+V47 TEST top10 share=56.85% distinct=254
+  V47 vs V28 changed rows: 2255/6753 (33.39%)
+
+CSV rows=6753 same-sets=4498 changed=2255

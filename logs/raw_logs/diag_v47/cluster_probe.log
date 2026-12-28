@@ -1,0 +1,14 @@
+﻿fold=0 cfg=uniform ESS=13506 done 5s
+fold=0 cfg=exact0.5 ESS=6168 done 4s
+fold=0 cfg=exact1.0 ESS=3262 done 4s
+fold=0 cfg=local0.5 ESS=11559 done 4s
+fold=0 cfg=local1.0 ESS=8751 done 4s
+fold=0 cfg=presc0.5 ESS=12865 done 4s
+fold=0 cfg=presc1.0 ESS=11955 done 5s
+fold=1 cfg=uniform ESS=20259 done 6s
+fold=1 cfg=exact0.5 ESS=8444 done 6s
+fold=1 cfg=exact1.0 ESS=4366 done 6s
+fold=1 cfg=local0.5 ESS=17295 done 7s
+fold=1 cfg=local1.0 ESS=13014 done 7s
+fold=1 cfg=presc0.5 ESS=19154 done 7s
+fold=1 cfg=presc1.0 ESS=17700 done 6s

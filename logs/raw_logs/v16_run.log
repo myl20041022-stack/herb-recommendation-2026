@@ -1,0 +1,69 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026 | 设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU 显存 4.00GB
+
+==================== Fold 1/5 ====================
+  生成教师软分布...
+[S4 - Distill-SetTransV3-ASL] F1@5: 0.23621
+[S5 - Distill-CleanSwiGLU-ASL]F1@5: 0.23486
+[S6 - Distill-DeepSwiGLU-T075]F1@5: 0.24030  (耗时: 331.6s)
+
+==================== Fold 2/5 ====================
+  生成教师软分布...
+[S4 - Distill-SetTransV3-ASL] F1@5: 0.24229
+[S5 - Distill-CleanSwiGLU-ASL]F1@5: 0.24090
+[S6 - Distill-DeepSwiGLU-T075]F1@5: 0.24152  (耗时: 331.3s)
+
+==================== Fold 3/5 ====================
+  生成教师软分布...
+[S4 - Distill-SetTransV3-ASL] F1@5: 0.23607
+[S5 - Distill-CleanSwiGLU-ASL]F1@5: 0.23476
+[S6 - Distill-DeepSwiGLU-T075]F1@5: 0.23601  (耗时: 302.7s)
+
+==================== Fold 4/5 ====================
+  生成教师软分布...
+[S4 - Distill-SetTransV3-ASL] F1@5: 0.23374
+[S5 - Distill-CleanSwiGLU-ASL]F1@5: 0.23165
+[S6 - Distill-DeepSwiGLU-T075]F1@5: 0.23902  (耗时: 328.1s)
+
+==================== Fold 5/5 ====================
+  生成教师软分布...
+[S4 - Distill-SetTransV3-ASL] F1@5: 0.23709
+[S5 - Distill-CleanSwiGLU-ASL]F1@5: 0.23527
+[S6 - Distill-DeepSwiGLU-T075]F1@5: 0.23972  (耗时: 350.3s)
+
+==================== V16 单模 5-Fold OOF 总结 ====================
+>>> OOF S4(Distill-Trans-ASL)   : 0.23708
+>>> OOF S5(Distill-SwiGLU-ASL)  : 0.23549
+>>> OOF S6(Distill-SwiGLU-T075) : 0.23931
+
+模型池: 18 路
+Power=1.02 | 18模型池 Bagged 嵌套 5-Fold OOF F1@5: 0.24180
+Power=1.05 | 18模型池 Bagged 嵌套 5-Fold OOF F1@5: 0.24188
+Power=1.08 | 18模型池 Bagged 嵌套 5-Fold OOF F1@5: 0.24189
+
+>>> 最终最优嵌套 OOF F1@5: 0.24189 (power=1.08, 原最佳: 0.24218)
+
+=== 非零权重模型 ===
+  * v12b-M2     : 0.007
+  * v12b-M3     : 0.007
+  * v12b-M4     : 0.113
+  * v12b-M5     : 0.086
+  * v12b-M6     : 0.131
+  * v13-M3      : 0.025
+  * v13-M4      : 0.063
+  * v13-M5      : 0.010
+  * v13-M6      : 0.084
+  * v15-M1      : 0.137
+  * v15-M2      : 0.009
+  * v15-M3      : 0.086
+  * v16-M1      : 0.033
+  * v16-M2      : 0.108
+  * v16-M3      : 0.096
+
+全部完成！总耗时: 2733.6s | 已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v16.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,14]
+2    27014   [22,15,45,60,83]
+3    27015   [83,45,69,80,22]
+4    27016   [22,281,77,45,0]

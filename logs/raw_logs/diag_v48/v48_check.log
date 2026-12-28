@@ -1,0 +1,38 @@
+﻿wsl.exe : wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+所在位置 行:1 字符: 146
++ ... WSL_UTF8=1; wsl.exe -d Ubuntu -- bash /mnt/d/dsh_work/web/Herb_Recomm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wsl: 检测到 localh...持 localhost 代理。:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+=== pipeline OOF ===
+V28: stage1=0.24220 rerank=0.24226 LR0.1=0.23805
+V47: stage1=0.24442 rerank=0.24449 LR0.1=0.24078
+V48: stage1=0.24365 rerank=0.24382 LR0.1=0.23944
+V48 vs V28 rerank delta=+0.00156
+
+strata (V28 -> V48):
+  single       n=19143 0.22798 -> 0.22866 (+0.00068)
+  multi        n= 7869 0.27701 -> 0.28071 (+0.00370)
+  rare<50      n= 2436 0.25865 -> 0.26106 (+0.00241)
+  mid50-500    n=13010 0.24530 -> 0.24797 (+0.00267)
+  common>=500  n=11566 0.23539 -> 0.23553 (+0.00014)
+  by block: b0:+0.00196 b1:+0.00055 b2:+0.00126 b3:+0.00247
+
+exposure strata (V28 -> V48):
+  0      train_n=  2493 test_n= 1208 delta=+0.00052
+  1-2    train_n=  2284 test_n=  451 delta=+0.00857
+  3-9    train_n=  2004 test_n=  539 delta=+0.00142
+  10-99  train_n=  6114 test_n= 1461 delta=+0.00116
+  >=100  train_n= 14117 test_n= 3094 delta=+0.00081
+  exposure-weighted expected test delta=+0.00140
+
+=== test predictions ===
+V28: top10=59.43% distinct=202
+V47: top10=56.85% distinct=254
+V48: top10=59.56% distinct=216
+V47 vs V28 changed 2255/6753 (33.39%)
+V48 vs V28 changed 1687/6753 (24.98%)
+V48 changed rows that V47 also changed: 1496 / V48 changed 1687
+submission_v48_stage1.csv: rows=6753 valid=True
+submission_v48_rerank.csv: rows=6753 valid=True

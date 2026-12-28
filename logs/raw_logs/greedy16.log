@@ -1,0 +1,74 @@
+设备: cuda
+train 27012 | test 6753 | items 805
+已加载 v12b: 6 路
+已加载 v13: 6 路
+已加载 v14: 4 路
+
+模型池: 16 路 | oof (16, 27012, 805) 1.30GB | test (16, 6753, 805) 0.32GB
+
+=== 各模型单模 OOF ===
+/home/lmy/projects/Herb_Recommendation_2026/run_greedy16.py:68: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+  V12b-M1(Ridge)            : 0.23480
+  V12b-M2(Trans-ASL)        : 0.23711
+  V12b-M3(SwiGLU-ASL)       : 0.23611
+  V12b-M4(DeepSwiGLU-LN)    : 0.23873
+  V12b-M5(DCNv2-LN)         : 0.23803
+  V12b-M6(MultiDAE)         : 0.23871
+  V13-M1(GraphRidge)        : 0.23380
+  V13-M2(TransV3-ASL)       : 0.23688
+  V13-M3(SwiGLUV3-ASL)      : 0.23521
+  V13-M4(DeepSwiGLUV3-LN)   : 0.23888
+  V13-M5(DCNv3-LN)          : 0.23667
+  V13-M6(ResMultiDAE-TTA)   : 0.23845
+  V14-M1(SwiGLU-TopK)       : 0.23763
+  V14-M2(DCNv4-TopK)        : 0.23598
+  V14-M3(TransV4-ASL)       : 0.23644
+  V14-M4(MultiDAE-Large)    : 0.23542
+
+=== 16 路贪心稀疏嵌套寻优 ===
+  p=1.00 fold1 done
+  p=1.00 fold2 done
+  p=1.00 fold3 done
+  p=1.00 fold4 done
+  p=1.00 fold5 done
+Power=1.00 | 16模型池贪心嵌套 5-Fold OOF F1@5: 0.24161
+  p=1.05 fold1 done
+  p=1.05 fold2 done
+  p=1.05 fold3 done
+  p=1.05 fold4 done
+  p=1.05 fold5 done
+Power=1.05 | 16模型池贪心嵌套 5-Fold OOF F1@5: 0.24153
+  p=1.10 fold1 done
+  p=1.10 fold2 done
+  p=1.10 fold3 done
+  p=1.10 fold4 done
+  p=1.10 fold5 done
+Power=1.10 | 16模型池贪心嵌套 5-Fold OOF F1@5: 0.24205
+
+>>> 最终最优嵌套 OOF F1@5: 0.24205 (power=1.1, 对比 V13-Greedy: 0.24192)
+>>> 平均模型权重: [0.0, 0.005, 0.01, 0.055, 0.25, 0.325, 0.0, 0.005, 0.045, 0.11, 0.02, 0.02, 0.02, 0.055, 0.03, 0.05]
+
+=== 非零权重模型 ===
+  * V12b-M2(Trans-ASL)        : 0.005
+  * V12b-M3(SwiGLU-ASL)       : 0.010
+  * V12b-M4(DeepSwiGLU-LN)    : 0.055
+  * V12b-M5(DCNv2-LN)         : 0.250
+  * V12b-M6(MultiDAE)         : 0.325
+  * V13-M2(TransV3-ASL)       : 0.005
+  * V13-M3(SwiGLUV3-ASL)      : 0.045
+  * V13-M4(DeepSwiGLUV3-LN)   : 0.110
+  * V13-M5(DCNv3-LN)          : 0.020
+  * V13-M6(ResMultiDAE-TTA)   : 0.020
+  * V14-M1(SwiGLU-TopK)       : 0.020
+  * V14-M2(DCNv4-TopK)        : 0.055
+  * V14-M3(TransV4-ASL)       : 0.030
+  * V14-M4(MultiDAE-Large)    : 0.050
+
+全部完成！总耗时: 193.0s | 已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v14.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,25]
+2    27014   [22,15,45,60,83]
+3    27015   [83,69,45,80,22]
+4    27016   [22,281,77,45,0]

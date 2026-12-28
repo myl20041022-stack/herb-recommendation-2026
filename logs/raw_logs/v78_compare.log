@@ -1,0 +1,6 @@
+V72 stage1   vs V55_rerank changed 1542/6753 (22.83%) top10=60.63% distinct=220
+V72 rerank   vs V55_rerank changed 1540/6753 (22.80%) top10=60.60% distinct=221
+V72b rerank  vs V55_rerank changed 492/6753 (7.29%) top10=60.06% distinct=217
+V72 stage1   exact-order diff vs V55: [ 484 1260 2143 2125 2365]
+V72 rerank   exact-order diff vs V55: [ 486 1265 2168 2141 2366]
+V72b rerank  exact-order diff vs V55: [ 251  661  782  997 1132]

@@ -1,0 +1,28 @@
+运行设备: cuda (FP32 精确模式)
+训练集: 多症状 7869 / 27012 (29.1%) | 测试集: 2325 / 6753 (34.4%)
+矩阵加载完成 (18 路模型, 1.46 GiB, 耗时 4.0s)，开始批量贪心寻优...
+/home/lmy/projects/Herb_Recommendation_2026/run_v18_greedy_fp32.py:80: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+p_single=1.05, p_multi=1.05 | 嵌套 OOF F1@5: 0.24151 (59.75s)
+p_single=1.06, p_multi=1.02 | 嵌套 OOF F1@5: 0.24173 (54.41s)
+p_single=1.08, p_multi=1.02 | 嵌套 OOF F1@5: 0.24183 (48.09s)
+p_single=1.08, p_multi=1.00 | 嵌套 OOF F1@5: 0.24176 (48.90s)
+p_single=1.10, p_multi=1.02 | 嵌套 OOF F1@5: 0.24149 (49.05s)
+p_single=1.04, p_multi=1.04 | 嵌套 OOF F1@5: 0.24180 (48.43s)
+
+>>> 最优嵌套 OOF F1@5: 0.24183 (p_single=1.08, p_multi=1.02 | 原最佳: 0.24218) | 总耗时: 312.7s
+  * v12b-M3     : 0.012
+  * v12b-M4     : 0.156
+  * v12b-M5     : 0.060
+  * v12b-M6     : 0.116
+  * v13-M3      : 0.072
+  * v13-M4      : 0.072
+  * v13-M5      : 0.016
+  * v13-M6      : 0.100
+  * v15-M1      : 0.180
+  * v15-M2      : 0.028
+  * v15-M3      : 0.096
+  * v18-M1      : 0.020
+  * v18-M2      : 0.016
+  * v18-M3      : 0.044
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v18_greedy.csv

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+
+# Competition data, pretrained vectors and intermediate caches (not redistributed)
+data/
+features/
+result/
+*.npz
+*.npy
+
+# Large / local artifacts
+*.mp4
+*.zip

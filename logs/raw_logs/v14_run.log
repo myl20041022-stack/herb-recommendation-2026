@@ -1,0 +1,27 @@
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16
+正在通过镜像加载 BAAI/bge-large-zh-v1.5 ...
+BGE-Large 提取并缓存完成: (391, 1024)
+
+==================== Fold 1/5 ====================
+[M1 - DeepSwiGLUV4-TopKLoss]   F1@5: 0.23472
+[M2 - SetLightGCN-DCNv4-TopK]  F1@5: 0.23560
+[M3 - SetLightGCN-TransV4-ASL] F1@5: 0.23673
+[M4 - ResMultiDAE-BGELarge]    F1@5: 0.23551  (耗时: 234.6s)
+
+==================== Fold 2/5 ====================
+[M1 - DeepSwiGLUV4-TopKLoss]   F1@5: 0.24070
+[M2 - SetLightGCN-DCNv4-TopK]  F1@5: 0.23986
+[M3 - SetLightGCN-TransV4-ASL] F1@5: 0.24177
+[M4 - ResMultiDAE-BGELarge]    F1@5: 0.23970  (耗时: 218.6s)
+
+==================== Fold 3/5 ====================
+[M1 - DeepSwiGLUV4-TopKLoss]   F1@5: 0.23472
+[M2 - SetLightGCN-DCNv4-TopK]  F1@5: 0.23324
+[M3 - SetLightGCN-TransV4-ASL] F1@5: 0.23517
+[M4 - ResMultiDAE-BGELarge]    F1@5: 0.23408  (耗时: 192.1s)
+
+==================== Fold 4/5 ====================
+[M1 - DeepSwiGLUV4-TopKLoss]   F1@5: 0.23584
+[M2 - SetLightGCN-DCNv4-TopK]  F1@5: 0.23640

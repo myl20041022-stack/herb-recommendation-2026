@@ -1,0 +1,19 @@
+﻿wsl.exe : wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+所在位置 行:1 字符: 146
++ ... WSL_UTF8=1; wsl.exe -d Ubuntu -- bash /mnt/d/dsh_work/web/Herb_Recomm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wsl: 检测到 localh...持 localhost 代理。:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+fold=0 policy=list weight=assigned   unw=0.21295 W.01=0.21187 W.1=0.20934 (6s)
+fold=0 policy=list weight=dedup      unw=0.21528 W.01=0.21421 W.1=0.21211 (5s)
+fold=0 policy=list weight=dedup_len  unw=0.21904 W.01=0.21764 W.1=0.21463 (4s)
+fold=0 policy=list weight=dedup_len05 unw=0.21823 W.01=0.21691 W.1=0.21405 (4s)
+fold=0 policy=f1   weight=dedup      unw=0.21904 W.01=0.21764 W.1=0.21463 (4s)
+fold=0 policy=f1   weight=dedup_len  unw=0.21877 W.01=0.21735 W.1=0.21401 (4s)
+fold=1 policy=list weight=assigned   unw=0.21798 W.01=0.21651 W.1=0.21331 (7s)
+fold=1 policy=list weight=dedup      unw=0.22043 W.01=0.21908 W.1=0.21567 (7s)
+fold=1 policy=list weight=dedup_len  unw=0.22397 W.01=0.22262 W.1=0.21982 (7s)
+fold=1 policy=list weight=dedup_len05 unw=0.22137 W.01=0.21997 W.1=0.21701 (8s)
+fold=1 policy=f1   weight=dedup      unw=0.22397 W.01=0.22262 W.1=0.21982 (7s)
+fold=1 policy=f1   weight=dedup_len  unw=0.22443 W.01=0.22326 W.1=0.22043 (7s)

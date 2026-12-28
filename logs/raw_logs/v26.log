@@ -1,0 +1,100 @@
+运行设备: cuda | 启动高阶交互架构 V26...
+clean feature dim = 1652
+
+==================== Fold 1/5 ====================
+    [M1] seed 42: best_f1=0.23245 (9s)
+    [M1] seed 2026: best_f1=0.23541 (17s)
+    [M1] seed 777: best_f1=0.23527 (17s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.23678
+    [M2] seed 42: best_f1=0.23780 (13s)
+    [M2] seed 2026: best_f1=0.23334 (7s)
+    [M2] seed 777: best_f1=0.23781 (13s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.23758
+    [M3] seed 42: best_f1=0.23754 (26s)
+    [M3] seed 2026: best_f1=0.23952 (28s)
+    [M3] seed 777: best_f1=0.23719 (27s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.23929  (耗时: 157.5s)
+
+==================== Fold 2/5 ====================
+    [M1] seed 42: best_f1=0.23611 (8s)
+    [M1] seed 2026: best_f1=0.23622 (6s)
+    [M1] seed 777: best_f1=0.23640 (12s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.23949
+    [M2] seed 42: best_f1=0.24065 (9s)
+    [M2] seed 2026: best_f1=0.24240 (13s)
+    [M2] seed 777: best_f1=0.24024 (9s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.24364
+    [M3] seed 42: best_f1=0.23647 (8s)
+    [M3] seed 2026: best_f1=0.23785 (10s)
+    [M3] seed 777: best_f1=0.23805 (12s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.24008  (耗时: 89.0s)
+
+==================== Fold 3/5 ====================
+    [M1] seed 42: best_f1=0.23143 (8s)
+    [M1] seed 2026: best_f1=0.23289 (9s)
+    [M1] seed 777: best_f1=0.23007 (8s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.23423
+    [M2] seed 42: best_f1=0.23499 (15s)
+    [M2] seed 2026: best_f1=0.23489 (8s)
+    [M2] seed 777: best_f1=0.23329 (9s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.23697
+    [M3] seed 42: best_f1=0.23379 (13s)
+    [M3] seed 2026: best_f1=0.23514 (21s)
+    [M3] seed 777: best_f1=0.23359 (11s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.23692  (耗时: 103.3s)
+
+==================== Fold 4/5 ====================
+    [M1] seed 42: best_f1=0.23313 (15s)
+    [M1] seed 2026: best_f1=0.22989 (7s)
+    [M1] seed 777: best_f1=0.23377 (19s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.23582
+    [M2] seed 42: best_f1=0.23109 (8s)
+    [M2] seed 2026: best_f1=0.23546 (14s)
+    [M2] seed 777: best_f1=0.23517 (14s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.23692
+    [M3] seed 42: best_f1=0.23646 (21s)
+    [M3] seed 2026: best_f1=0.22996 (6s)
+    [M3] seed 777: best_f1=0.23582 (21s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.23932  (耗时: 126.7s)
+
+==================== Fold 5/5 ====================
+    [M1] seed 42: best_f1=0.23414 (13s)
+    [M1] seed 2026: best_f1=0.23236 (9s)
+    [M1] seed 777: best_f1=0.23129 (5s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.23649
+    [M2] seed 42: best_f1=0.23912 (16s)
+    [M2] seed 2026: best_f1=0.23823 (14s)
+    [M2] seed 777: best_f1=0.23884 (13s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.23904
+    [M3] seed 42: best_f1=0.23955 (23s)
+    [M3] seed 2026: best_f1=0.23706 (13s)
+    [M3] seed 777: best_f1=0.23734 (19s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.24075  (耗时: 125.1s)
+
+==================== V26 单模 5-Fold OOF 总结 ====================
+>>> OOF M1(TriBranch-FM)      : 0.23656
+>>> OOF M2(DualScale-DAE)     : 0.23883
+>>> OOF M3(DenseCross-KD)     : 0.23927
+
+模型池 M=18 | oof_all 1.46 GiB
+Power=1.03 | 18模型池纯离散贪心嵌套 OOF F1@5: 0.24208
+Power=1.05 | 18模型池纯离散贪心嵌套 OOF F1@5: 0.24216
+Power=1.07 | 18模型池纯离散贪心嵌套 OOF F1@5: 0.24196
+
+>>> V26 一阶段最优嵌套 OOF F1@5: 0.24216 (power=1.05 | 原一阶段最佳: 0.24218) | 总耗时: 890.5s
+  * v12b-M3     : 0.020
+  * v12b-M4     : 0.143
+  * v12b-M5     : 0.073
+  * v12b-M6     : 0.160
+  * v13-M2      : 0.007
+  * v13-M3      : 0.057
+  * v13-M4      : 0.017
+  * v13-M5      : 0.010
+  * v13-M6      : 0.057
+  * v15-M1      : 0.160
+  * v15-M2      : 0.010
+  * v15-M3      : 0.073
+  * v26-M1      : 0.027
+  * v26-M2      : 0.093
+  * v26-M3      : 0.093
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v26.csv

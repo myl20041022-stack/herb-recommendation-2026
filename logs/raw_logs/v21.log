@@ -1,0 +1,13 @@
+运行设备: cuda | 重排器: LightGBM
+共享字符词表维度: 709
+EASE 输入维度 D_x=1613
+>>> 闭式 Joint-EASE^R 单模 5-Fold OOF F1@5: 0.22274 (耗时 9.2s)
+模型池 M=16
+>>> 16 路池 (+Joint-EASE^R) 严格嵌套 OOF F1@5: 0.24218 (原 15 路基准: 0.24218)
+Fold 1/5 重排完成 (6.1s)
+Fold 2/5 重排完成 (6.1s)
+Fold 3/5 重排完成 (7.5s)
+Fold 4/5 重排完成 (8.4s)
+Fold 5/5 重排完成 (11.1s)
+>>> V21 严格嵌套 5-Fold OOF F1@5: 0.24230 (各折 alpha: [0.2, 0.2, 0.12, 0.12, 0.2] | 原最佳: 0.24218) | 总耗时: 139.3s
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v21.csv

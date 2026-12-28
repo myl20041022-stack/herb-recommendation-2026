@@ -1,0 +1,46 @@
+﻿===== v12b_run.log =====
+==================== Fold 1/5 ====================
+[M6 - Generative-MultiDAE]    F1@5: 0.23870  (耗时: 232.9s)
+==================== Fold 2/5 ====================
+[M6 - Generative-MultiDAE]    F1@5: 0.24362  (耗时: 197.3s)
+==================== Fold 3/5 ====================
+[M6 - Generative-MultiDAE]    F1@5: 0.23547  (耗时: 180.5s)
+==================== Fold 4/5 ====================
+[M6 - Generative-MultiDAE]    F1@5: 0.23654  (耗时: 225.1s)
+==================== Fold 5/5 ====================
+[M6 - Generative-MultiDAE]    F1@5: 0.23920  (耗时: 228.8s)
+==================== V12 5-Fold OOF 总结 ====================
+>>> OOF M1 (CharBGE-Ridge)          : 0.23480
+>>> OOF M2 (SetLightGCN-Trans-ASL)  : 0.23711
+>>> OOF M3 (Clean-SwiGLU-ASL)       : 0.23611
+>>> OOF M4 (DeepSwiGLUV2-LN)        : 0.23873
+>>> OOF M5 (SetLightGCN-DCNv2-LN)   : 0.23803
+>>> OOF M6 (Generative-MultiDAE)    : 0.23871
+===== v13_run.log =====
+==================== Fold 1/5 ====================
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23869  (耗时: 287.4s)
+==================== Fold 2/5 ====================
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.24321  (耗时: 240.4s)
+==================== Fold 3/5 ====================
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23638  (耗时: 258.8s)
+==================== Fold 4/5 ====================
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23559  (耗时: 263.0s)
+==================== Fold 5/5 ====================
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23837  (耗时: 254.6s)
+==================== V13 单模 5-Fold OOF 总结 ====================
+>>> OOF M1 (GraphCF-CharBGE-Ridge)  : 0.23380
+>>> OOF M2 (SetLightGCN-TransV3-ASL): 0.23688
+>>> OOF M3 (Clean-SwiGLUV3-ASL)     : 0.23521
+>>> OOF M4 (DeepSwiGLUV3-LN)        : 0.23888
+>>> OOF M5 (SetLightGCN-DCNv3-LN)   : 0.23667
+>>> OOF M6 (Residual-MultiDAE-TTA)  : 0.23845
+===== where v15 saved =====
+run_v14.py:605:oof_v14 = np.stack(oof_list, axis=0)
+run_v14.py:607:np.save(os.path.join(RESULT_DIR, "oof_v14.npy"), oof_v14)
+run_v14.py:614:oof_pool, test_pool = [oof_v14], [test_v14]
+run_v17.py:320:test_v15 = np.load(os.path.join(RESULT_DIR, "test_v15.npy"))
+run_v17.py:321:te_teacher_z = 0.50 * test_v15[0] + 0.20 * test_v15[1] + 0.30 * test_v15[2]
+run_v17.py:325:del test_v15, te_teacher_z, scaled
+run_v26.py:470:test_v15 = np.load(os.path.join(RESULT_DIR, "test_v15.npy"))
+run_v26.py:471:te_teacher_z = 0.50 * test_v15[0] + 0.20 * test_v15[1] + 0.30 * test_v15[2]
+run_v26.py:475:del test_v15, te_teacher_z, scaled

@@ -1,0 +1,20 @@
+﻿=== baseline alpha 0.30 ===
+base alpha0.30 OOF=0.24462
+
+=== rank-transformed ranker score ===
+  rank a=0.14 0.24435
+  rank a=0.20 0.24435
+  rank a=0.24 0.24441
+  rank a=0.28 0.24441
+  rank a=0.30 0.24438
+  rank a=0.34 0.24431
+
+=== preserve base top-k (k=1,2,3) with alpha 0.30 ===
+  preserve top1: 0.24462
+  preserve top2: 0.24461
+  preserve top3: 0.24460
+
+=== alpha applied only within top-K candidates (K=5,10,20) ===
+  topK=5: 0.24415
+  topK=10: 0.24461
+  topK=20: 0.24462

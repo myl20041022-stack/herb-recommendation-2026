@@ -1,0 +1,31 @@
+final_v106b.py 独立复现运行日志
+============================================================
+运行时间: 2026-12-28 14:25:29 +0800
+平台: Windows-11-10.0.26300-SP0
+Python: 3.12.16
+torch: 2.15.0+cpu, cuda_available=False
+numpy: 2.5.4, pandas: 3.1.1, scipy: 1.18.1, sklearn: 1.9.1
+HERB_ROOT: D:\dsh_work\web\Herb_Recommendation_2026\_repro_root
+命令: D:\APP\anaconda\envs\jupyter\python.exe -X utf8 D:\dsh_work\web\Herb_Recommendation_2026\_repro_root\final_v106b.py
+说明: 仅使用 data/、features/symptom_bge.npz 与 result/v79、result/v102 缓存；不访问测试标签。
+------------------------------------------------------------
+exit_code: 0
+elapsed_sec: 8.82
+---- stdout ----
+saved D:\dsh_work\web\Herb_Recommendation_2026\_repro_root\submission_v106b_w15_loc35_REPRO.csv | rows=6753 Top-10=59.64% cov=218
+与已提交的 V106b 逐行集合比较：不同行数 = 0  (应为 0)
+------------------------------------------------------------
+输出校验
+reference_rows: 6753, repro_rows: 6753
+user_id_order_equal: True
+order_difference_rows: 2 (recommendation order only; F1@5 is order-independent)
+set_difference_rows: 0
+reference_sha256: d54b25535b866a4f4624ee94987313babbc11c27d129758142c1d6d70fa1bbb7
+repro_sha256:     3a8f0b96efc588896a8c058945018886943511fa284bfc13b9045d20e21c65a7
+byte_identical: False
+newline_normalized_sha256_ref:   d54b25535b866a4f4624ee94987313babbc11c27d129758142c1d6d70fa1bbb7
+newline_normalized_sha256_repro: 245ea490f2eab62b34130a9b42f034582bbe850ca7f8b2e4c06f4b49053edc30
+newline_normalized_identical: False
+说明: 参考文件为 LF，pandas 在 Windows 上写出的复现文件为 CRLF；另有 2 行仅推荐顺序不同。
+      F1@5 只比较集合，因此以 set_difference_rows=0 作为复现一致性的判据。
+============================================================

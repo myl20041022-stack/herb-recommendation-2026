@@ -1,0 +1,51 @@
+[09:51:27] 运行设备: cuda | 加载模型数: 18 | oof_raw (18, 27012, 805) (1.46 GiB)
+[09:51:39] Platt 校准 fold 1/5 完成，累计 12s
+[09:51:50] Platt 校准 fold 2/5 完成，累计 22s
+[09:52:00] Platt 校准 fold 3/5 完成，累计 33s
+[09:52:11] Platt 校准 fold 4/5 完成，累计 43s
+[09:52:21] Platt 校准 fold 5/5 完成，累计 54s
+/home/lmy/projects/Herb_Recommendation_2026/run_blend18_opt.py:60: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+[09:53:36] cal_mix=0.00 | p=1.02 | pop_beta=0.000 | 嵌套 5-Fold OOF: 0.24170  (71s)
+[09:54:39] cal_mix=0.00 | p=1.02 | pop_beta=0.015 | 嵌套 5-Fold OOF: 0.24152  (63s)
+[09:55:41] cal_mix=0.00 | p=1.02 | pop_beta=0.030 | 嵌套 5-Fold OOF: 0.24145  (62s)
+[09:56:43] cal_mix=0.00 | p=1.02 | pop_beta=0.045 | 嵌套 5-Fold OOF: 0.24095  (62s)
+[09:57:50] cal_mix=0.00 | p=1.05 | pop_beta=0.000 | 嵌套 5-Fold OOF: 0.24184  (64s)
+[09:58:52] cal_mix=0.00 | p=1.05 | pop_beta=0.015 | 嵌套 5-Fold OOF: 0.24155  (62s)
+[09:59:54] cal_mix=0.00 | p=1.05 | pop_beta=0.030 | 嵌套 5-Fold OOF: 0.24152  (61s)
+[10:00:55] cal_mix=0.00 | p=1.05 | pop_beta=0.045 | 嵌套 5-Fold OOF: 0.24112  (61s)
+[10:02:00] cal_mix=0.15 | p=1.02 | pop_beta=0.000 | 嵌套 5-Fold OOF: 0.24184  (62s)
+[10:03:01] cal_mix=0.15 | p=1.02 | pop_beta=0.015 | 嵌套 5-Fold OOF: 0.24175  (61s)
+[10:04:02] cal_mix=0.15 | p=1.02 | pop_beta=0.030 | 嵌套 5-Fold OOF: 0.24178  (61s)
+[10:05:04] cal_mix=0.15 | p=1.02 | pop_beta=0.045 | 嵌套 5-Fold OOF: 0.24124  (61s)
+[10:06:09] cal_mix=0.15 | p=1.05 | pop_beta=0.000 | 嵌套 5-Fold OOF: 0.24153  (62s)
+[10:07:11] cal_mix=0.15 | p=1.05 | pop_beta=0.015 | 嵌套 5-Fold OOF: 0.24136  (62s)
+[10:08:12] cal_mix=0.15 | p=1.05 | pop_beta=0.030 | 嵌套 5-Fold OOF: 0.24146  (61s)
+[10:09:13] cal_mix=0.15 | p=1.05 | pop_beta=0.045 | 嵌套 5-Fold OOF: 0.24163  (61s)
+[10:10:18] cal_mix=0.30 | p=1.02 | pop_beta=0.000 | 嵌套 5-Fold OOF: 0.24171  (61s)
+[10:11:20] cal_mix=0.30 | p=1.02 | pop_beta=0.015 | 嵌套 5-Fold OOF: 0.24178  (62s)
+[10:12:22] cal_mix=0.30 | p=1.02 | pop_beta=0.030 | 嵌套 5-Fold OOF: 0.24200  (61s)
+[10:13:23] cal_mix=0.30 | p=1.02 | pop_beta=0.045 | 嵌套 5-Fold OOF: 0.24144  (62s)
+[10:14:29] cal_mix=0.30 | p=1.05 | pop_beta=0.000 | 嵌套 5-Fold OOF: 0.24173  (62s)
+[10:15:29] cal_mix=0.30 | p=1.05 | pop_beta=0.015 | 嵌套 5-Fold OOF: 0.24181  (61s)
+[10:16:31] cal_mix=0.30 | p=1.05 | pop_beta=0.030 | 嵌套 5-Fold OOF: 0.24150  (61s)
+[10:17:32] cal_mix=0.30 | p=1.05 | pop_beta=0.045 | 嵌套 5-Fold OOF: 0.24193  (61s)
+
+>>> 最优 18 模型池嵌套 OOF F1@5: 0.24200 (cal_mix=0.3, p=1.02, pop_beta=0.03 | 原最佳: 0.24218)
+  * v12b-M2     : 0.017
+  * v12b-M3     : 0.033
+  * v12b-M4     : 0.069
+  * v12b-M5     : 0.094
+  * v12b-M6     : 0.120
+  * v13-M1      : 0.010
+  * v13-M2      : 0.007
+  * v13-M3      : 0.034
+  * v13-M4      : 0.068
+  * v13-M6      : 0.075
+  * v15-M1      : 0.111
+  * v15-M2      : 0.007
+  * v15-M3      : 0.101
+  * v16-M1      : 0.010
+  * v16-M2      : 0.092
+  * v16-M3      : 0.151
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v16_opt.csv

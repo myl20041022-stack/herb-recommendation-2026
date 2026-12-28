@@ -1,0 +1,30 @@
+设备: cuda
+oof (6, 27012, 805) | test (6, 6753, 805)
+
+=== 各模型 OOF ===
+/home/lmy/projects/Herb_Recommendation_2026/run_v12b_blend.py:57: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(d > 0, 2 * p * r / d, 0.0)))
+>>> M1 (CharBGE-Ridge)          : 0.23480
+>>> M2 (SetTrans-ASL)           : 0.23711
+>>> M3 (Clean-SwiGLU-ASL)       : 0.23611
+>>> M4 (DeepSwiGLUV2-LN)        : 0.23873
+>>> M5 (DCNv2-LN)               : 0.23803
+>>> M6 (Generative-MultiDAE)    : 0.23871
+
+=== 严格嵌套 5 折 GPU 寻优 ===
+  fold1 best=0.24210 w=[0.016, 0.051, 0.055, 0.237, 0.341, 0.3]
+  fold2 best=0.24126 w=[0.005, 0.049, 0.095, 0.203, 0.473, 0.175]
+  fold3 best=0.24333 w=[0.005, 0.049, 0.095, 0.203, 0.473, 0.175]
+  fold4 best=0.24276 w=[0.016, 0.051, 0.055, 0.237, 0.341, 0.3]
+  fold5 best=0.24233 w=[0.012, 0.011, 0.114, 0.155, 0.319, 0.388]
+
+>>> 严格无偏嵌套 5-Fold OOF F1@5 (w=[0.011, 0.042, 0.083, 0.207, 0.389, 0.268]): 0.24178
+>>> 对比: V9=0.24106 | V11-OPT=0.24042 | V8=0.25361
+
+总耗时 207.4s | 已保存: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v12b.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,25]
+2    27014   [22,15,45,83,60]
+3    27015   [83,69,45,80,22]
+4    27016   [22,281,77,45,0]

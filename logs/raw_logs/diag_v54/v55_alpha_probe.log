@@ -1,0 +1,14 @@
+﻿=== V52 fixed alpha curve ===
+  alpha=0.00 OOF=0.24411 single=0.22904 multi=0.28075
+  alpha=0.06 OOF=0.24410 single=0.22895 multi=0.28094
+  alpha=0.08 OOF=0.24419 single=0.22906 multi=0.28102
+  alpha=0.10 OOF=0.24426 single=0.22905 multi=0.28126
+  alpha=0.12 OOF=0.24435 single=0.22911 multi=0.28143
+  alpha=0.14 OOF=0.24439 single=0.22912 multi=0.28153
+  alpha=0.16 OOF=0.24443 single=0.22915 multi=0.28158
+  alpha=0.18 OOF=0.24447 single=0.22917 multi=0.28169
+  alpha=0.20 OOF=0.24448 single=0.22915 multi=0.28176
+  test alpha=0.08 vs 0.10: changed=28 top10=59.64% distinct=214
+  test alpha=0.12 vs 0.10: changed=36 top10=59.64% distinct=214
+  test alpha=0.14 vs 0.10: changed=84 top10=59.61% distinct=215
+  test alpha=0.16 vs 0.10: changed=116 top10=59.54% distinct=215

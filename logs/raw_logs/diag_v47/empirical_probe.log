@@ -1,0 +1,68 @@
+﻿single-symptom rows 19143/27012
+V28 stage1 single=0.22786 all=0.24220
+V28 rerank single=0.22798 all=0.24226
+ns quantiles (single rows): [   0.   57.  141.  410.  794. 1812. 2188.]
+
+alpha=0.0: empirical single F1=0.22468 all=0.16797
+  stage1 beta=0.05 single=0.22782 all=0.24218
+  stage1 beta=0.10 single=0.22784 all=0.24219
+  stage1 beta=0.20 single=0.22790 all=0.24223
+  stage1 beta=0.30 single=0.22823 all=0.24247
+  stage1 beta=0.50 single=0.22804 all=0.24233
+  stage1 beta=0.80 single=0.22782 all=0.24218
+  stage1 beta=1.00 single=0.22468 all=0.23995
+  final beta=0.05 single=0.22794 all=0.24224
+  final beta=0.10 single=0.22792 all=0.24222
+  final beta=0.20 single=0.22785 all=0.24217
+  final beta=0.30 single=0.22784 all=0.24216
+  final beta=0.50 single=0.22786 all=0.24218
+  final beta=0.80 single=0.22808 all=0.24233
+  final beta=1.00 single=0.22468 all=0.23992
+
+alpha=10.0: empirical single F1=0.22496 all=0.16817
+  stage1 beta=0.05 single=0.22793 all=0.24226
+  stage1 beta=0.10 single=0.22798 all=0.24229
+  stage1 beta=0.20 single=0.22805 all=0.24234
+  stage1 beta=0.30 single=0.22808 all=0.24236
+  stage1 beta=0.50 single=0.22801 all=0.24231
+  stage1 beta=0.80 single=0.22802 all=0.24231
+  stage1 beta=1.00 single=0.22496 all=0.24015
+  final beta=0.05 single=0.22796 all=0.24225
+  final beta=0.10 single=0.22796 all=0.24225
+  final beta=0.20 single=0.22794 all=0.24223
+  final beta=0.30 single=0.22791 all=0.24221
+  final beta=0.50 single=0.22801 all=0.24228
+  final beta=0.80 single=0.22805 all=0.24231
+  final beta=1.00 single=0.22496 all=0.24012
+
+alpha=100.0: empirical single F1=0.22369 all=0.16727
+  stage1 beta=0.05 single=0.22802 all=0.24232
+  stage1 beta=0.10 single=0.22809 all=0.24236
+  stage1 beta=0.20 single=0.22813 all=0.24240
+  stage1 beta=0.30 single=0.22829 all=0.24251
+  stage1 beta=0.50 single=0.22810 all=0.24237
+  stage1 beta=0.80 single=0.22804 all=0.24233
+  stage1 beta=1.00 single=0.22369 all=0.23925
+  final beta=0.05 single=0.22796 all=0.24225
+  final beta=0.10 single=0.22795 all=0.24224
+  final beta=0.20 single=0.22799 all=0.24227
+  final beta=0.30 single=0.22794 all=0.24224
+  final beta=0.50 single=0.22809 all=0.24234
+  final beta=0.80 single=0.22813 all=0.24237
+  final beta=1.00 single=0.22369 all=0.23922
+
+alpha=500.0: empirical single F1=0.21861 all=0.16367
+  stage1 beta=0.05 single=0.22805 all=0.24234
+  stage1 beta=0.10 single=0.22811 all=0.24238
+  stage1 beta=0.20 single=0.22853 all=0.24268
+  stage1 beta=0.30 single=0.22827 all=0.24250
+  stage1 beta=0.50 single=0.22821 all=0.24245
+  stage1 beta=0.80 single=0.22649 all=0.24123
+  stage1 beta=1.00 single=0.21861 all=0.23565
+  final beta=0.05 single=0.22796 all=0.24225
+  final beta=0.10 single=0.22799 all=0.24227
+  final beta=0.20 single=0.22800 all=0.24228
+  final beta=0.30 single=0.22799 all=0.24227
+  final beta=0.50 single=0.22816 all=0.24239
+  final beta=0.80 single=0.22827 all=0.24247
+  final beta=1.00 single=0.21861 all=0.23562

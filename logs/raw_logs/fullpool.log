@@ -1,0 +1,51 @@
+设备: cuda
+train 27012 | test 6753 | items 805
+已加载 v12b: 6 路模型
+已加载 v13: 6 路模型
+已加载 v14: 4 路模型
+已加载 v15: 3 路模型
+
+--- 对比实验 A: v12b + v13 + v15 (15路强模型池) ---
+
+  [Pool=v12b+v13+v15] 15 路 | oof 1.22GB
+/home/lmy/projects/Herb_Recommendation_2026/run_fullpool.py:65: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+  [Pool=v12b+v13+v15] Power=0.95 | 嵌套 5-Fold OOF F1@5: 0.24190
+  [Pool=v12b+v13+v15] Power=1.00 | 嵌套 5-Fold OOF F1@5: 0.24167
+  [Pool=v12b+v13+v15] Power=1.05 | 嵌套 5-Fold OOF F1@5: 0.24218
+  [Pool=v12b+v13+v15] Power=1.10 | 嵌套 5-Fold OOF F1@5: 0.24150
+
+--- 对比实验 B: v12b + v13 + v14 + v15 (19路全量池) ---
+
+  [Pool=v12b+v13+v14+v15] 19 路 | oof 1.54GB
+  [Pool=v12b+v13+v14+v15] Power=0.95 | 嵌套 5-Fold OOF F1@5: 0.24177
+  [Pool=v12b+v13+v14+v15] Power=1.00 | 嵌套 5-Fold OOF F1@5: 0.24148
+  [Pool=v12b+v13+v14+v15] Power=1.05 | 嵌套 5-Fold OOF F1@5: 0.24162
+  [Pool=v12b+v13+v14+v15] Power=1.10 | 嵌套 5-Fold OOF F1@5: 0.24163
+
+>>> 最终胜出 (15模型池) 无偏嵌套 OOF F1@5: 0.24218 (power=1.05, 对比 V13-Greedy: 0.24192)
+
+=== 非零权重模型 ===
+  * v12b-M1     : 0.003
+  * v12b-M2     : 0.003
+  * v12b-M3     : 0.020
+  * v12b-M4     : 0.170
+  * v12b-M5     : 0.093
+  * v12b-M6     : 0.113
+  * v13-M1      : 0.003
+  * v13-M2      : 0.003
+  * v13-M3      : 0.070
+  * v13-M4      : 0.107
+  * v13-M5      : 0.020
+  * v13-M6      : 0.107
+  * v15-M1      : 0.167
+  * v15-M2      : 0.013
+  * v15-M3      : 0.107
+
+全部完成！总耗时: 516.1s | 已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v15_fullpool.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,14]
+2    27014   [22,15,45,60,83]
+3    27015   [83,45,69,80,22]
+4    27016   [22,281,77,45,0]

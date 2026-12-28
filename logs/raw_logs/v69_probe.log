@@ -1,0 +1,15 @@
+train rows: repeated combos 24519 (0.908); combos also in test 21776 (0.806)
+
+=== v36_bgelg (w=0.3) mean delta=+0.00094 ===
+  all                    n=27012 delta=+0.00094
+  unique combo           n= 2493 delta=+0.00032
+  repeated combo         n=24519 delta=+0.00100
+  combo also in test     n=21776 delta=+0.00028
+  combo NOT in test      n= 5236 delta=+0.00365
+
+=== v34_smooth (w=0.25) mean delta=+0.00160 ===
+  all                    n=27012 delta=+0.00160
+  unique combo           n= 2493 delta=-0.00773
+  repeated combo         n=24519 delta=+0.00255
+  combo also in test     n=21776 delta=-0.00042
+  combo NOT in test      n= 5236 delta=+0.01002

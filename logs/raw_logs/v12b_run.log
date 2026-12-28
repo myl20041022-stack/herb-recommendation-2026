@@ -1,0 +1,53 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+症状中文词根特征维度: 236
+
+==================== Fold 1/5 ====================
+[M1 - CharBGE-Ridge]          F1@5: 0.23323
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23722
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23581
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.24019
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.23793
+[M6 - Generative-MultiDAE]    F1@5: 0.23870  (耗时: 232.9s)
+
+==================== Fold 2/5 ====================
+[M1 - CharBGE-Ridge]          F1@5: 0.24062
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.24182
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.24105
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.24190
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.24145
+[M6 - Generative-MultiDAE]    F1@5: 0.24362  (耗时: 197.3s)
+
+==================== Fold 3/5 ====================
+[M1 - CharBGE-Ridge]          F1@5: 0.23469
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23531
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23606
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.23514
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.23563
+[M6 - Generative-MultiDAE]    F1@5: 0.23547  (耗时: 180.5s)
+
+==================== Fold 4/5 ====================
+[M1 - CharBGE-Ridge]          F1@5: 0.23209
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23263
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23326
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.23717
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.23734
+[M6 - Generative-MultiDAE]    F1@5: 0.23654  (耗时: 225.1s)
+
+==================== Fold 5/5 ====================
+[M1 - CharBGE-Ridge]          F1@5: 0.23339
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23858
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23437
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.23923
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.23778
+[M6 - Generative-MultiDAE]    F1@5: 0.23920  (耗时: 228.8s)
+
+==================== V12 5-Fold OOF 总结 ====================
+>>> OOF M1 (CharBGE-Ridge)          : 0.23480
+>>> OOF M2 (SetLightGCN-Trans-ASL)  : 0.23711
+>>> OOF M3 (Clean-SwiGLU-ASL)       : 0.23611
+>>> OOF M4 (DeepSwiGLUV2-LN)        : 0.23873
+>>> OOF M5 (SetLightGCN-DCNv2-LN)   : 0.23803
+>>> OOF M6 (Generative-MultiDAE)    : 0.23871

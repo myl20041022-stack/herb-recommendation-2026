@@ -1,0 +1,9 @@
+groups 4092 train rows 27012
+GroupKFold nested w: [0.3, 0.3, 0.3, 0.3, 0.3]
+GroupKFold nested F1: 0.24504 base: 0.24411
+
+unseen-in-test combos rows: 5236
+w=0.0: all=0.24411 unseen_combo=0.28384 seen_combo=0.23455
+w=0.1: all=0.24449 unseen_combo=0.28535 seen_combo=0.23466
+w=0.2: all=0.24469 unseen_combo=0.28637 seen_combo=0.23467
+w=0.3: all=0.24504 unseen_combo=0.28748 seen_combo=0.23484

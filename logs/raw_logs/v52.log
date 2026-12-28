@@ -1,0 +1,14 @@
+运行设备: cuda | 启动 V52（V51 底座 + V15 S2/S3 去重版替换）...
+共享字符词表维度: 709
+模型池 M=18 | oof_all 1.46 GiB
+V52 固定 V28 权重 + V51底座/V15S2S3去重 OOF F1@5: 0.24411 (耗时 22.0s)
+Fold 1/5 完成 (耗时 12.5s)
+Fold 2/5 完成 (耗时 10.0s)
+Fold 3/5 完成 (耗时 11.0s)
+Fold 4/5 完成 (耗时 13.7s)
+Fold 5/5 完成 (耗时 14.6s)
+>>> V52 重排 严格嵌套 5-Fold OOF F1@5: 0.24426 (各折选中 alpha: [0.1, 0.1, 0.1, 0.1, 0.1] | V21 线上最佳: 0.24230) | 总耗时: 87.7s
+已保存 V52 分数矩阵: /home/lmy/projects/Herb_Recommendation_2026/result/v52/v52_scores.npz | avg_alpha=0.1
+已保存 V52 候选:
+  1. /home/lmy/projects/Herb_Recommendation_2026/result/v52/submission_v52_stage1.csv 
+  2. /home/lmy/projects/Herb_Recommendation_2026/result/v52/submission_v52_rerank.csv

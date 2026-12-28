@@ -1,0 +1,14 @@
+运行设备: cuda | 启动 V65（V55 底座/alpha 不变，候选集 K_CAND 30 -> 60）...
+共享字符词表维度: 709
+模型池 M=18 | oof_all 1.46 GiB
+V52 固定 V28 权重 + V51底座/V15S2S3去重 OOF F1@5: 0.24411 (耗时 24.9s)
+Fold 1/5 完成 (耗时 16.9s)
+Fold 2/5 完成 (耗时 12.2s)
+Fold 3/5 完成 (耗时 14.1s)
+Fold 4/5 完成 (耗时 24.4s)
+Fold 5/5 完成 (耗时 22.9s)
+>>> V65 重排 严格嵌套 5-Fold OOF F1@5: 0.24414 (各折选中 alpha: [0.14, 0.14, 0.1, 0.14, 0.08] | V21 线上最佳: 0.24230) | 总耗时: 121.2s
+已保存 V65 分数矩阵: /home/lmy/projects/Herb_Recommendation_2026/result/v65/v65_scores.npz | avg_alpha=0.12
+已保存 V65 候选:
+  1. /home/lmy/projects/Herb_Recommendation_2026/result/v65/submission_v65_stage1.csv 
+  2. /home/lmy/projects/Herb_Recommendation_2026/result/v65/submission_v65_rerank.csv

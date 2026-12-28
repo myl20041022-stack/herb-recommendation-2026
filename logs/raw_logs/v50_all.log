@@ -1,0 +1,12 @@
+V50_FOREGROUND_START 13:51:15
+SKIP v50_v12b.py (outputs exist)
+START v50_v13.py 13:51:15
+END v50_v13.py ok 14:13:00
+START v50_v26.py 14:13:00
+END v50_v26.py ok 14:24:40
+START pipeline 14:24:40
+END pipeline ok 14:25:49
+START check 14:25:49
+END check ok 14:25:57
+V50_ALL_DONE
+V50_FOREGROUND_EXIT 0 14:25:57

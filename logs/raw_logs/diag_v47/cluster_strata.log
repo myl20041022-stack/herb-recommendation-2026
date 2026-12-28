@@ -1,0 +1,70 @@
+﻿
+===== forward_0 =====
+
+  uniform overall=0.21710
+    single         n= 4874 0.21001
+    multi          n= 1879 0.23547
+    unseen set     n= 1001 0.21906
+    unseen multi   n=  968 0.22056
+    seen set       n= 5752 0.21675
+    seen multi     n=  911 0.25132
+    rare<50        n=  983 0.20511
+    common>=500    n= 1341 0.23270
+    unseen-multi share=14.3% multi share=27.8%
+
+  presc0.5 overall=0.21854
+    single         n= 4874 0.21116
+    multi          n= 1879 0.23769
+    unseen set     n= 1001 0.22100
+    unseen multi   n=  968 0.22261
+    seen set       n= 5752 0.21811
+    seen multi     n=  911 0.25372
+    rare<50        n=  983 0.20592
+    common>=500    n= 1341 0.23218
+    unseen-multi share=14.3% multi share=27.8%
+
+  presc1.0 overall=0.21904
+    single         n= 4874 0.21183
+    multi          n= 1879 0.23777
+    unseen set     n= 1001 0.21860
+    unseen multi   n=  968 0.22071
+    seen set       n= 5752 0.21912
+    seen multi     n=  911 0.25590
+    rare<50        n=  983 0.20753
+    common>=500    n= 1341 0.23218
+    unseen-multi share=14.3% multi share=27.8%
+
+===== forward_1 =====
+
+  uniform overall=0.22175
+    single         n= 4669 0.21052
+    multi          n= 2084 0.24692
+    unseen set     n= 1065 0.22364
+    unseen multi   n= 1021 0.22665
+    seen set       n= 5688 0.22140
+    seen multi     n= 1063 0.26639
+    rare<50        n=  860 0.20720
+    common>=500    n= 1763 0.22222
+    unseen-multi share=15.1% multi share=30.9%
+
+  presc0.5 overall=0.22327
+    single         n= 4669 0.21299
+    multi          n= 2084 0.24631
+    unseen set     n= 1065 0.22407
+    unseen multi   n= 1021 0.22669
+    seen set       n= 5688 0.22313
+    seen multi     n= 1063 0.26516
+    rare<50        n=  860 0.20862
+    common>=500    n= 1763 0.22319
+    unseen-multi share=15.1% multi share=30.9%
+
+  presc1.0 overall=0.22397
+    single         n= 4669 0.21366
+    multi          n= 2084 0.24706
+    unseen set     n= 1065 0.22632
+    unseen multi   n= 1021 0.22904
+    seen set       n= 5688 0.22353
+    seen multi     n= 1063 0.26436
+    rare<50        n=  860 0.21020
+    common>=500    n= 1763 0.22339
+    unseen-multi share=15.1% multi share=30.9%

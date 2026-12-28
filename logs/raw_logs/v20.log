@@ -1,0 +1,21 @@
+运行设备: cuda | 二阶段重排器: LightGBM
+共享字符词表维度: 709 (症状 390 / 药材 805)
+一阶段 15 模型池基准 OOF F1@5: 0.24218 (耗时 45.9s)
+Fold 1/5 重排器训练完成 (耗时 18.8s)
+Fold 2/5 重排器训练完成 (耗时 18.1s)
+Fold 3/5 重排器训练完成 (耗时 18.6s)
+Fold 4/5 重排器训练完成 (耗时 17.7s)
+Fold 5/5 重排器训练完成 (耗时 19.5s)
+
+=== 二阶段 GBDT 重排融合扫描 (alpha=0.00 为原冠军基准) ===
+  alpha=0.00 | 5-Fold OOF F1@5: 0.24218
+  alpha=0.05 | 5-Fold OOF F1@5: 0.24222
+  alpha=0.10 | 5-Fold OOF F1@5: 0.24224
+  alpha=0.15 | 5-Fold OOF F1@5: 0.24198
+  alpha=0.20 | 5-Fold OOF F1@5: 0.24196
+  alpha=0.25 | 5-Fold OOF F1@5: 0.24196
+  alpha=0.30 | 5-Fold OOF F1@5: 0.24213
+  alpha=0.40 | 5-Fold OOF F1@5: 0.24207
+
+>>> 最终最优二阶段重排 OOF F1@5: 0.24224 (alpha=0.10 | 原冠军基准: 0.24218) | 总耗时: 140.1s
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v20_rerank.csv

@@ -1,0 +1,52 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+症状中文词根特征维度: 236
+
+==================== Fold 1/5 ====================
+  [V50] dedup+len row-weight ESS=17550/21609
+[M1 - CharBGE-Ridge]          F1@5: 0.23323
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23671
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23363
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.24460
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.24393
+[M6 - Generative-MultiDAE]    F1@5: 0.23736  (耗时: 244.5s)
+
+==================== Fold 2/5 ====================
+  [V50] dedup+len row-weight ESS=17551/21609
+[M1 - CharBGE-Ridge]          F1@5: 0.24062
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.24000
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23754
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.24506
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.24430
+[M6 - Generative-MultiDAE]    F1@5: 0.23995  (耗时: 209.5s)
+
+==================== Fold 3/5 ====================
+  [V50] dedup+len row-weight ESS=17544/21610
+[M1 - CharBGE-Ridge]          F1@5: 0.23469
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23537
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23295
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.24163
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.24025
+[M6 - Generative-MultiDAE]    F1@5: 0.23620  (耗时: 224.4s)
+
+==================== Fold 4/5 ====================
+  [V50] dedup+len row-weight ESS=17577/21610
+[M1 - CharBGE-Ridge]          F1@5: 0.23209
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23231
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23199
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.24092
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.24251
+[M6 - Generative-MultiDAE]    F1@5: 0.23433  (耗时: 252.8s)
+
+==================== Fold 5/5 ====================
+  [V50] dedup+len row-weight ESS=17530/21610
+[M1 - CharBGE-Ridge]          F1@5: 0.23339
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23655
+[M3 - Clean-SwiGLU-ASL]       F1@5: 0.23145
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.24356
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.24590
+[M6 - Generative-MultiDAE]    F1@5: 0.23779  (耗时: 247.1s)
+
+[V50] saved dedup+len v12b matrices; exiting before legacy blending

@@ -1,0 +1,32 @@
+﻿=== lag-1 symptom Jaccard scan (blocks of 2,700 rows) ===
+  rows     0- 2699: mean=0.10127 exact-match=0.0741
+  rows  2700- 5399: mean=0.09877 exact-match=0.0715
+  rows  5400- 8099: mean=0.09007 exact-match=0.0615
+  rows  8100-10799: mean=0.10344 exact-match=0.0730
+  rows 10800-13499: mean=0.09343 exact-match=0.0619
+  rows 13500-16199: mean=0.09689 exact-match=0.0685
+  rows 16200-18899: mean=0.07918 exact-match=0.0526
+  rows 18900-21599: mean=0.06914 exact-match=0.0426
+  rows 21600-24299: mean=0.08360 exact-match=0.0537
+  rows 24300-26999: mean=0.09736 exact-match=0.0626
+  rows 27000-29699: mean=0.01980 exact-match=0.0093
+  rows 29700-32399: mean=0.02690 exact-match=0.0156
+  rows 32400-33764: mean=0.02607 exact-match=0.0139
+  TEST rows 27012-33764: mean=0.02374 exact-match=0.0126
+  TEST shuffled: mean=0.02273
+
+=== block-boundary lag-1 ===
+  train block     0- 6752: 0.09806
+  train block  6753-13505: 0.09690
+  train block 13506-20258: 0.08588
+  train block 20259-27011: 0.08453
+  boundary 27010-27012: 0.11111
+
+  test support by position: first1000=789.63 last1000=771.52
+  train support by position: first1000=829.14 last1000=887.42
+
+=== V28 test top5 local overlap (lag 1) ===
+  actual: mean overlap=0.3048
+  shuffled overlap=0.3041
+  forward_0 prediction lag1 overlap=0.3459 shuffled=0.2765
+  forward_1 prediction lag1 overlap=0.3515 shuffled=0.2927

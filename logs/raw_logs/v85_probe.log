@@ -1,0 +1,12 @@
+nodup rows: 19871/27012
+v28   online=0.1929880 | stage1 all=0.24220 nodup=0.23655 | rerank all=0.24226 nodup=0.23657
+v48   online=0.1933514 | stage1 all=0.24365 nodup=0.23777 | rerank all=0.24382 nodup=0.23778
+v51   online=0.1934846 | stage1 all=0.24397 nodup=0.23799 | rerank all=0.24404 nodup=0.23799
+v52   online=0.1937199 | stage1 all=0.24411 nodup=0.23815 | rerank all=0.24426 nodup=0.23812
+v55   online=0.1937621 | stage1 all=0.24411 nodup=0.23815 | rerank all=0.24439 nodup=0.23812
+v57   online=0.1937056 | stage1 all=0.24411 nodup=0.23815 | rerank all=0.24462 nodup=0.23819
+v72b  online=0.1937344 | stage1 all=0.24449 nodup=0.23811 | rerank all=0.24461 nodup=0.23814
+
+spearman(nodup_rerank, online) = 0.7500000000000002
+kendall(nodup_rerank, online) = 0.6190476190476191
+spearman(all_rerank, online)   = 0.7500000000000002

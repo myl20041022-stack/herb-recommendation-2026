@@ -1,0 +1,29 @@
+[1] 提取药材知识文本
+    有属性边的药材 799 | 有 properties_json 的药材 1024
+
+[2] 为 805 味药组装知识文本
+    组装完成 505/805 味 (62.7%)
+    无文本 300 味
+
+--- 文本样例 ---
+  [甘草] 本品为豆科植物甘草GlycyrrhizauralensisFisch.、胀果甘草Glycyrrhizai72，lataBat.或光果甘草GlycyrrhizagLa-braL.的干燥根和根茎。春，秋二季采挖，除去须根，晒干。
+  [当归] 本品为伞形科植物当归Angelicasin:ensis(Oliv.)Diels的干燥根。秋末采挖，除去须根和泥沙，待水分稍蒸发后，捆成小把，上棚，用烟火慢慢熏干。
+  [白术] 性味：苦温。本品为菊科植物白术AtractμlodesmacrocephalaKoidz.的干燥根茎。
+  [人参] 功效：安补魂魄。本品为五加科植物人参PanaxginsengC．A.Mey．的干燥根和根茎。
+  [茯苓] 本品为多孔菌科真菌茯苓Poriacocos(Schw.)Wolf的干燥菌核。
+
+[3] BGE-Large 编码
+No sentence-transformers model found with name BAAI/bge-large-zh-v1.5. Creating a new one with mean pooling.
+    模型加载完成 (6s)
+    症状编码 (390, 1024) (1s)
+    药材编码 (805, 1024) (8s)
+
+[4] 计算 S_ext
+    S_ext (391, 805) | 范围 [0.000, 0.684]
+
+[5] 与训练集实际 P(药|症) 的相关性
+    出现>20次的症状: 279
+    平均 Pearson 相关（逐症状）: 0.0131  (n=279)
+    >0.3 的症状占比: 0.0%
+
+总耗时 17s

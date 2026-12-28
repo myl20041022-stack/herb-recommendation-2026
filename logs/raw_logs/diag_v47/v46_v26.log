@@ -1,0 +1,79 @@
+运行设备: cuda | 启动高阶交互架构 V26...
+clean feature dim = 1652
+
+==================== Fold 1/5 ====================
+  [V46] dedup row-weight ESS=19051/21609
+    [M1] seed 42: best_f1=0.24044 (21s)
+    [M1] seed 2026: best_f1=0.23814 (18s)
+    [M1] seed 777: best_f1=0.23780 (11s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.24121
+    [M2] seed 42: best_f1=0.23925 (14s)
+    [M2] seed 2026: best_f1=0.23932 (13s)
+    [M2] seed 777: best_f1=0.23883 (13s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.23920
+    [M3] seed 42: best_f1=0.24151 (22s)
+    [M3] seed 2026: best_f1=0.24244 (23s)
+    [M3] seed 777: best_f1=0.23954 (15s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.24345  (耗时: 150.8s)
+
+==================== Fold 2/5 ====================
+  [V46] dedup row-weight ESS=19059/21609
+    [M1] seed 42: best_f1=0.23984 (11s)
+    [M1] seed 2026: best_f1=0.23840 (8s)
+    [M1] seed 777: best_f1=0.24074 (17s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.24376
+    [M2] seed 42: best_f1=0.23952 (10s)
+    [M2] seed 2026: best_f1=0.24086 (12s)
+    [M2] seed 777: best_f1=0.23839 (8s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.24317
+    [M3] seed 42: best_f1=0.24081 (16s)
+    [M3] seed 2026: best_f1=0.24212 (20s)
+    [M3] seed 777: best_f1=0.23939 (7s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.24430  (耗时: 108.7s)
+
+==================== Fold 3/5 ====================
+  [V46] dedup row-weight ESS=19054/21610
+    [M1] seed 42: best_f1=0.23304 (9s)
+    [M1] seed 2026: best_f1=0.23769 (16s)
+    [M1] seed 777: best_f1=0.23549 (9s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.23886
+    [M2] seed 42: best_f1=0.23632 (13s)
+    [M2] seed 2026: best_f1=0.23669 (14s)
+    [M2] seed 777: best_f1=0.23531 (13s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.23697
+    [M3] seed 42: best_f1=0.23811 (18s)
+    [M3] seed 2026: best_f1=0.23992 (24s)
+    [M3] seed 777: best_f1=0.23974 (26s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.24147  (耗时: 143.4s)
+
+==================== Fold 4/5 ====================
+  [V46] dedup row-weight ESS=19065/21610
+    [M1] seed 42: best_f1=0.23680 (18s)
+    [M1] seed 2026: best_f1=0.23712 (18s)
+    [M1] seed 777: best_f1=0.23921 (17s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.23867
+    [M2] seed 42: best_f1=0.23414 (11s)
+    [M2] seed 2026: best_f1=0.23543 (13s)
+    [M2] seed 777: best_f1=0.23516 (13s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.23688
+    [M3] seed 42: best_f1=0.24038 (18s)
+    [M3] seed 2026: best_f1=0.24009 (25s)
+    [M3] seed 777: best_f1=0.24038 (25s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.24119  (耗时: 158.1s)
+
+==================== Fold 5/5 ====================
+  [V46] dedup row-weight ESS=19039/21610
+    [M1] seed 42: best_f1=0.24061 (16s)
+    [M1] seed 2026: best_f1=0.23929 (16s)
+    [M1] seed 777: best_f1=0.24090 (16s)
+[V26-M1 TriBranch-Factorized] F1@5: 0.24152
+    [M2] seed 42: best_f1=0.23836 (14s)
+    [M2] seed 2026: best_f1=0.23782 (13s)
+    [M2] seed 777: best_f1=0.23896 (14s)
+[V26-M2 DualScale-MultiDAE]   F1@5: 0.23931
+    [M3] seed 42: best_f1=0.24204 (24s)
+    [M3] seed 2026: best_f1=0.24318 (25s)
+    [M3] seed 777: best_f1=0.24413 (26s)
+[V26-M3 DenseCross-Distill]   F1@5: 0.24482  (耗时: 163.8s)
+
+[V46] saved dedup v26 matrices; exiting before legacy blending

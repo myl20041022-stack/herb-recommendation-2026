@@ -1,0 +1,17 @@
+﻿wsl.exe : wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+所在位置 行:1 字符: 146
++ ... WSL_UTF8=1; wsl.exe -d Ubuntu -- bash /mnt/d/dsh_work/web/Herb_Recomm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wsl: 检测到 localh...持 localhost 代理。:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+V51 base stage1=0.24397 LR0.1=0.23956
+S2     stage1=0.24404 (+0.00008) LR0.1=0.23964 (+0.00009) exp_w=+0.00003 changed=50 top10=59.56% distinct=214
+    single: +0.00000
+    multi: +0.00026
+S3     stage1=0.24402 (+0.00005) LR0.1=0.23966 (+0.00010) exp_w=+0.00003 changed=87 top10=59.75% distinct=212
+    single: +0.00009
+    multi: -0.00003
+S2+S3  stage1=0.24411 (+0.00014) LR0.1=0.23974 (+0.00019) exp_w=+0.00005 changed=83 top10=59.70% distinct=214
+    single: +0.00011
+    multi: +0.00022

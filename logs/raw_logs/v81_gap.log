@@ -1,0 +1,16 @@
+train |G| mean 6.513512512957204 test ns mean 1.573374796386791
+
+|G| by symptom count (train):
+  ns=1: n= 19143 mean|G|=6.14
+  ns=2: n=  4996 mean|G|=7.10
+  ns=3: n=  1694 mean|G|=7.68
+  ns=4: n=   695 mean|G|=8.15
+  ns=5: n=   247 mean|G|=8.00
+  ns=6: n=   129 mean|G|=8.61
+  ns=7: n=    64 mean|G|=9.42
+  ns=8: n=    22 mean|G|=10.32
+
+reweighted train |G| estimate for test: 6.59
+local=0.24439 online=0.193762 ratio=0.7928 implied test |G|=9.52
+local=0.24411 online=0.193762 ratio=0.7937 implied test |G|=9.51
+local=0.24226 online=0.192988 ratio=0.7966 implied test |G|=9.45

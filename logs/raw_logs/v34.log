@@ -1,0 +1,26 @@
+运行设备: cuda | 启动 V34 (共现图平滑 + BGE-Large 双分支 + 浅层重排)...
+BGE-Large: sym (391, 1024) | herb (805, 1024)
+平滑特征维度: 1415
+  [M1-SwiGLU] fold1/5 F1@5=0.24152 (31s)
+  [M1-SwiGLU] fold2/5 F1@5=0.24324 (30s)
+  [M1-SwiGLU] fold3/5 F1@5=0.23989 (30s)
+  [M1-SwiGLU] fold4/5 F1@5=0.24026 (30s)
+  [M1-SwiGLU] fold5/5 F1@5=0.24041 (30s)
+>>> [V34-M1 Smooth-SwiGLU 4-Seed] 5-Fold OOF F1@5: 0.24106 (耗时 153.3s)
+  [M2-DualDAE] fold1/5 F1@5=0.23872 (19s)
+  [M2-DualDAE] fold2/5 F1@5=0.24061 (19s)
+  [M2-DualDAE] fold3/5 F1@5=0.23530 (19s)
+  [M2-DualDAE] fold4/5 F1@5=0.23879 (19s)
+  [M2-DualDAE] fold5/5 F1@5=0.23901 (19s)
+>>> [V34-M2 Smooth-DualDAE 3-Seed] 5-Fold OOF F1@5: 0.23848 (耗时 248.7s)
+
+模型池 M=20
+>>> 20 路一阶段新底座 嵌套 OOF F1@5: 0.24449 (原 18 路最佳: 0.24220 | M1权重: 0.187 | M2权重: 0.000)
+Fold 1/5 重排完成 (耗时 12.6s)
+Fold 2/5 重排完成 (耗时 11.8s)
+Fold 3/5 重排完成 (耗时 10.0s)
+Fold 4/5 重排完成 (耗时 13.9s)
+Fold 5/5 重排完成 (耗时 10.1s)
+
+>>> V34 严格嵌套 5-Fold OOF F1@5: 0.24449 (各折 alpha: [0.0, 0.0, 0.0, 0.0, 0.0] | 原最高 V28_rerank: 0.24226) | 总耗时: 422.2s
+已保存: submission_v34_rerank.csv (及 submission_v34_stage1.csv) | 与 V28_rerank 共有 3623/6753 名患者变化

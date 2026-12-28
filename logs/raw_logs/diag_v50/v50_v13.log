@@ -1,0 +1,77 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+症状词根维度: 236 | 草药词根维度: 488
+
+==================== Fold 1/5 ====================
+  [V50] dedup+len row-weight ESS=17550/21609
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23244
+    [V50 checkpoint] saved v13_f0_M2.npz
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23647
+    [V50 checkpoint] saved v13_f0_M3.npz
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23311
+    [V50 checkpoint] saved v13_f0_M4.npz
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24467
+    [V50 checkpoint] saved v13_f0_M5.npz
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.24394
+    [V50 checkpoint] saved v13_f0_M6.npz
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23731  (耗时: 264.0s)
+
+==================== Fold 2/5 ====================
+  [V50] dedup+len row-weight ESS=17551/21609
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23946
+    [V50 checkpoint] saved v13_f1_M2.npz
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.24029
+    [V50 checkpoint] saved v13_f1_M3.npz
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23726
+    [V50 checkpoint] saved v13_f1_M4.npz
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24476
+    [V50 checkpoint] saved v13_f1_M5.npz
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.24274
+    [V50 checkpoint] saved v13_f1_M6.npz
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.24033  (耗时: 227.3s)
+
+==================== Fold 3/5 ====================
+  [V50] dedup+len row-weight ESS=17544/21610
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23337
+    [V50 checkpoint] saved v13_f2_M2.npz
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23505
+    [V50 checkpoint] saved v13_f2_M3.npz
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23317
+    [V50 checkpoint] saved v13_f2_M4.npz
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24087
+    [V50 checkpoint] saved v13_f2_M5.npz
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.24072
+    [V50 checkpoint] saved v13_f2_M6.npz
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23476  (耗时: 263.0s)
+
+==================== Fold 4/5 ====================
+  [V50] dedup+len row-weight ESS=17577/21610
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23054
+    [V50 checkpoint] saved v13_f3_M2.npz
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23152
+    [V50 checkpoint] saved v13_f3_M3.npz
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23178
+    [V50 checkpoint] saved v13_f3_M4.npz
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24056
+    [V50 checkpoint] saved v13_f3_M5.npz
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.24036
+    [V50 checkpoint] saved v13_f3_M6.npz
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23519  (耗时: 273.4s)
+
+==================== Fold 5/5 ====================
+  [V50] dedup+len row-weight ESS=17530/21610
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23320
+    [V50 checkpoint] saved v13_f4_M2.npz
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23535
+    [V50 checkpoint] saved v13_f4_M3.npz
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23143
+    [V50 checkpoint] saved v13_f4_M4.npz
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24472
+    [V50 checkpoint] saved v13_f4_M5.npz
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.24243
+    [V50 checkpoint] saved v13_f4_M6.npz
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23547  (耗时: 269.8s)
+
+[V50] saved dedup+len v13 matrices; exiting before legacy blending

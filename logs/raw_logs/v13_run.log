@@ -1,0 +1,56 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+症状词根维度: 236 | 草药词根维度: 488
+
+==================== Fold 1/5 ====================
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23244
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23575
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23381
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24013
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.23760
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23869  (耗时: 287.4s)
+
+==================== Fold 2/5 ====================
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23946
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.24230
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.24021
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24195
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.23862
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.24321  (耗时: 240.4s)
+
+==================== Fold 3/5 ====================
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23337
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23559
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23537
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.23579
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.23454
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23638  (耗时: 258.8s)
+
+==================== Fold 4/5 ====================
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23054
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23348
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23262
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.23773
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.23728
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23559  (耗时: 263.0s)
+
+==================== Fold 5/5 ====================
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23320
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23728
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23402
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.23878
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.23529
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23837  (耗时: 254.6s)
+
+==================== V13 单模 5-Fold OOF 总结 ====================
+>>> OOF M1 (GraphCF-CharBGE-Ridge)  : 0.23380
+>>> OOF M2 (SetLightGCN-TransV3-ASL): 0.23688
+>>> OOF M3 (Clean-SwiGLUV3-ASL)     : 0.23521
+>>> OOF M4 (DeepSwiGLUV3-LN)        : 0.23888
+>>> OOF M5 (SetLightGCN-DCNv3-LN)   : 0.23667
+>>> OOF M6 (Residual-MultiDAE-TTA)  : 0.23845
+已加载历史矩阵 v12b (6 路模型) 加入联合嵌套寻优
+
+=== GPU 嵌套寻优（模型池 12 路，候选 6000）===

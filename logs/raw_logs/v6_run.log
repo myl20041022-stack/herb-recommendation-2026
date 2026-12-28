@@ -1,0 +1,51 @@
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  项目目录: /home/lmy/projects/Herb_Recommendation_2026
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16
+【分布诊断】测试集样本中，症状组合在训练集完全出现过的比例: 5545/6753 (82.11%)
+【分布诊断】训练集平均症状数: 1.48, 测试集平均症状数: 1.57
+
+==================== GroupFold 1/5 ====================
+[M1 - Ridge+BGE+GCN]         F1@5: 0.22702
+[M2 - Gen-LightGCN-Trans-ASL] F1@5: 0.18638
+[M3 - Gen-LightGCN-Trans-LN]  F1@5: 0.22088
+[M4 - Gen-LightGCN-SwiGLU]    F1@5: 0.22476  (耗时: 86.0s)
+
+==================== GroupFold 2/5 ====================
+[M1 - Ridge+BGE+GCN]         F1@5: 0.21806
+[M2 - Gen-LightGCN-Trans-ASL] F1@5: 0.19904
+[M3 - Gen-LightGCN-Trans-LN]  F1@5: 0.21079
+[M4 - Gen-LightGCN-SwiGLU]    F1@5: 0.21675  (耗时: 101.2s)
+
+==================== GroupFold 3/5 ====================
+[M1 - Ridge+BGE+GCN]         F1@5: 0.23011
+[M2 - Gen-LightGCN-Trans-ASL] F1@5: 0.20243
+[M3 - Gen-LightGCN-Trans-LN]  F1@5: 0.23271
+[M4 - Gen-LightGCN-SwiGLU]    F1@5: 0.23341  (耗时: 90.3s)
+
+==================== GroupFold 4/5 ====================
+[M1 - Ridge+BGE+GCN]         F1@5: 0.22790
+[M2 - Gen-LightGCN-Trans-ASL] F1@5: 0.21015
+[M3 - Gen-LightGCN-Trans-LN]  F1@5: 0.22394
+[M4 - Gen-LightGCN-SwiGLU]    F1@5: 0.21867  (耗时: 86.6s)
+
+==================== GroupFold 5/5 ====================
+[M1 - Ridge+BGE+GCN]         F1@5: 0.20910
+[M2 - Gen-LightGCN-Trans-ASL] F1@5: 0.17136
+[M3 - Gen-LightGCN-Trans-LN]  F1@5: 0.20989
+[M4 - Gen-LightGCN-SwiGLU]    F1@5: 0.21319  (耗时: 60.6s)
+
+==================== GroupKFold 5-Fold 真实泛化总结 ====================
+>>> Group-OOF M1 (Ridge+BGE+GCN)          : 0.22244
+>>> Group-OOF M2 (Gen-LightGCN-Trans-ASL) : 0.19387
+>>> Group-OOF M3 (Gen-LightGCN-Trans-LN)  : 0.21964
+>>> Group-OOF M4 (Gen-LightGCN-SwiGLU)    : 0.22136
+>>> Best Group-OOF Ensemble (w=[0.041, 0.032, 0.420, 0.507]) F1@5: 0.22774
+
+全部完成！总耗时: 1001.9s，已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v6.csv
+   user_id           item_ids
+0    27012  [22,71,197,83,75]
+1    27013     [0,2,39,26,14]
+2    27014   [22,15,83,45,54]
+3    27015   [45,69,83,80,22]
+4    27016   [22,45,77,0,281]

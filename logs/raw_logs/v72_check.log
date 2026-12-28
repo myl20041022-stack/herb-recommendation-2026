@@ -1,0 +1,27 @@
+=== pipeline OOF ===
+V55: stage1=0.24411 rerank=0.24439 LR0.1=0.24004 avg_alpha=0.140 alphas=[0.14000000059604645, 0.14000000059604645, 0.14000000059604645, 0.14000000059604645, 0.14000000059604645]
+V72: stage1=0.24505 rerank=0.24500 LR0.1=0.24089 avg_alpha=0.092 alphas=[0.14000000059604645, 0.05999999865889549, 0.05999999865889549, 0.05999999865889549, 0.14000000059604645]
+V72 vs V55 rerank delta=+0.00062
+
+strata (V55 -> V72):
+  single       n=19143 0.22912 -> 0.22884 (-0.00028)
+  multi        n= 7869 0.28153 -> 0.28433 (+0.00280)
+  rare<50      n= 2436 0.26174 -> 0.26484 (+0.00310)
+  mid50-500    n=13010 0.24902 -> 0.24981 (+0.00079)
+  common>=500  n=11566 0.23552 -> 0.23542 (-0.00010)
+  by block: b0:+0.00056 b1:+0.00028 b2:+0.00114 b3:+0.00048
+
+exposure strata (V55 -> V72):
+  0      train_n=  2493 test_n= 1208 delta=+0.00007
+  1-2    train_n=  2284 test_n=  451 delta=+0.00664
+  3-9    train_n=  2004 test_n=  539 delta=+0.00311
+  10-99  train_n=  6114 test_n= 1461 delta=-0.00079
+  >=100  train_n= 14117 test_n= 3094 delta=-0.00000
+  exposure-weighted expected test delta=+0.00053
+
+=== test predictions ===
+V55: top10=59.61% distinct=215
+V72: top10=60.60% distinct=221
+V72 vs V55 changed 1540/6753 (22.80%)
+submission_v72_stage1.csv: rows=6753 valid=True
+submission_v72_rerank.csv: rows=6753 valid=True

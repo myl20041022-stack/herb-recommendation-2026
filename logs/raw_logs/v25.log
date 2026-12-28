@@ -1,0 +1,13 @@
+运行设备: cuda | 启动 5-Seed V21 稳健强化版 (V25)...
+共享字符词表维度: 709
+>>> 复用 Joint-EASE^R(λ=35) 单模 OOF F1@5: 0.22274
+模型池 M=16 | oof_all 1.30 GiB
+一阶段 16 路基底完成: 0.24218 (耗时 86.8s)
+Fold 1/5 完成 (耗时 11.9s)
+Fold 2/5 完成 (耗时 12.2s)
+Fold 3/5 完成 (耗时 17.3s)
+Fold 4/5 完成 (耗时 20.9s)
+Fold 5/5 完成 (耗时 23.2s)
+
+>>> V25 (5-Seed V21) 严格嵌套 5-Fold OOF F1@5: 0.24224 (各折选中 alpha: [0.12, 0.12, 0.12, 0.12, 0.12] | V21 单种子: 0.24230) | 总耗时: 176.3s
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v25.csv

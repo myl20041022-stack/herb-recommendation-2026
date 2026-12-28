@@ -1,0 +1,41 @@
+﻿
+===== forward_0 base=0.21996 smooth(tau=8,0.2)=0.22529 (+0.00533) =====
+  past   only: 0.22444 (+0.00448)
+  future only: 0.22553 (+0.00557)
+  permuted[0]: 0.14039 (-0.07956)
+  permuted[1]: 0.13880 (-0.08115)
+  permuted[2]: 0.13938 (-0.08057)
+  stratum nbr_sim==0   n= 2805 base=0.19335 new=0.20206 delta=+0.00871
+  stratum 0<sim<=0.5   n= 1748 base=0.24531 new=0.25207 delta=+0.00676
+  stratum sim>0.5      n= 2200 base=0.23374 new=0.23362 delta=-0.00012
+  stratum single       n= 4874 base=0.21229 new=0.21610 delta=+0.00381
+  stratum multi        n= 1879 base=0.23984 new=0.24911 delta=+0.00927
+  same-symptom-set pairs: near(<=8) n=2009 J=0.23678 | far(>1000) n=6552 J=0.06749
+  adjacent strata:
+    sim 0        pairs= 48746 mean_sim=0.000 label_J=0.08783
+    sim (0,.5]   pairs=  3185 mean_sim=0.356 label_J=0.16796
+    sim (.5,1]   pairs=  2057 mean_sim=0.993 label_J=0.23897
+
+===== forward_1 base=0.22495 smooth(tau=8,0.2)=0.22730 (+0.00235) =====
+  past   only: 0.22696 (+0.00201)
+  future only: 0.22753 (+0.00257)
+  permuted[0]: 0.14340 (-0.08155)
+  permuted[1]: 0.14521 (-0.07974)
+  permuted[2]: 0.14693 (-0.07802)
+  stratum nbr_sim==0   n= 2841 base=0.19752 new=0.20553 delta=+0.00801
+  stratum 0<sim<=0.5   n= 1862 base=0.25256 new=0.25316 delta=+0.00060
+  stratum sim>0.5      n= 2050 base=0.23791 new=0.23398 delta=-0.00393
+  stratum single       n= 4669 base=0.21354 new=0.21592 delta=+0.00237
+  stratum multi        n= 2084 base=0.25052 new=0.25280 delta=+0.00228
+  same-symptom-set pairs: near(<=8) n=1722 J=0.27768 | far(>1000) n=6327 J=0.07009
+  adjacent strata:
+    sim 0        pairs= 49093 mean_sim=0.000 label_J=0.08492
+    sim (0,.5]   pairs=  3114 mean_sim=0.358 label_J=0.17061
+    sim (.5,1]   pairs=  1781 mean_sim=0.989 label_J=0.27853
+
+=== real test block: local symptom similarity vs forward blocks ===
+  test lag   1: mean symptom Jaccard=0.02374
+  test lag   4: mean symptom Jaccard=0.01991
+  test lag   8: mean symptom Jaccard=0.02169
+  test lag  32: mean symptom Jaccard=0.02176
+  test lag 100: mean symptom Jaccard=0.02339

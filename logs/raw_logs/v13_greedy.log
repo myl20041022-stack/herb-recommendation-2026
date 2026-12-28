@@ -1,0 +1,4 @@
+/home/lmy/projects/Herb_Recommendation_2026/run_v13_greedy.py:37: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+Power=0.95 | 贪心稀疏嵌套 5-Fold OOF F1@5: 0.24177
+Power=1.00 | 贪心稀疏嵌套 5-Fold OOF F1@5: 0.24179

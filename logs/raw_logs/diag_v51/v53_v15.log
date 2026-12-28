@@ -1,0 +1,119 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026 | 运行设备: cuda | 启动 V53 (V15 + 去重+长度加权)...
+症状词根维度: 236 | 草药词根维度: 488
+
+==================== Fold 1/5 ====================
+  [V53] dedup+len row-weight ESS=17550/21609
+    [graph_sim] seed 42: best_f1=0.24429 (16s)
+    [V53 checkpoint] saved f0_tea1.npz
+    [dae] seed 42: best_f1=0.23549 (13s)
+    [V53 checkpoint] saved f0_tea2.npz
+    [graph_sim] seed 42: best_f1=0.24324 (21s)
+    [graph_sim] seed 2026: best_f1=0.24356 (19s)
+    [graph_sim] seed 777: best_f1=0.24346 (23s)
+    [V53 checkpoint] saved f0_S1.npz
+[S1 - Distill-DeepSwiGLUV3] F1@5: 0.24398
+    [graph_sim] seed 42: best_f1=0.24237 (24s)
+    [graph_sim] seed 2026: best_f1=0.24182 (23s)
+    [graph_sim] seed 777: best_f1=0.23871 (12s)
+    [V53 checkpoint] saved f0_S2.npz
+[S2 - Distill-DCNv3]        F1@5: 0.24279
+    [dae] seed 42: best_f1=0.23636 (20s)
+    [dae] seed 2026: best_f1=0.23447 (19s)
+    [dae] seed 777: best_f1=0.23593 (20s)
+    [V53 checkpoint] saved f0_S3.npz
+[S3 - Distill-MultiDAE]     F1@5: 0.23640  (耗时: 211.9s)
+
+==================== Fold 2/5 ====================
+  [V53] dedup+len row-weight ESS=17551/21609
+    [graph_sim] seed 42: best_f1=0.24317 (10s)
+    [V53 checkpoint] saved f1_tea1.npz
+    [dae] seed 42: best_f1=0.23909 (11s)
+    [V53 checkpoint] saved f1_tea2.npz
+    [graph_sim] seed 42: best_f1=0.24305 (19s)
+    [graph_sim] seed 2026: best_f1=0.24437 (21s)
+    [graph_sim] seed 777: best_f1=0.24481 (17s)
+    [V53 checkpoint] saved f1_S1.npz
+[S1 - Distill-DeepSwiGLUV3] F1@5: 0.24598
+    [graph_sim] seed 42: best_f1=0.24260 (21s)
+    [graph_sim] seed 2026: best_f1=0.24329 (24s)
+    [graph_sim] seed 777: best_f1=0.23921 (9s)
+    [V53 checkpoint] saved f1_S2.npz
+[S2 - Distill-DCNv3]        F1@5: 0.24563
+    [dae] seed 42: best_f1=0.23961 (18s)
+    [dae] seed 2026: best_f1=0.24173 (21s)
+    [dae] seed 777: best_f1=0.23928 (15s)
+    [V53 checkpoint] saved f1_S3.npz
+[S3 - Distill-MultiDAE]     F1@5: 0.24159  (耗时: 185.7s)
+
+==================== Fold 3/5 ====================
+  [V53] dedup+len row-weight ESS=17544/21610
+    [graph_sim] seed 42: best_f1=0.24012 (14s)
+    [V53 checkpoint] saved f2_tea1.npz
+    [dae] seed 42: best_f1=0.23378 (12s)
+    [V53 checkpoint] saved f2_tea2.npz
+    [graph_sim] seed 42: best_f1=0.24020 (24s)
+    [graph_sim] seed 2026: best_f1=0.24093 (23s)
+    [graph_sim] seed 777: best_f1=0.23927 (14s)
+    [V53 checkpoint] saved f2_S1.npz
+[S1 - Distill-DeepSwiGLUV3] F1@5: 0.24008
+    [graph_sim] seed 42: best_f1=0.23901 (20s)
+    [graph_sim] seed 2026: best_f1=0.23858 (15s)
+    [graph_sim] seed 777: best_f1=0.24059 (22s)
+    [V53 checkpoint] saved f2_S2.npz
+[S2 - Distill-DCNv3]        F1@5: 0.24027
+    [dae] seed 42: best_f1=0.23333 (17s)
+    [dae] seed 2026: best_f1=0.23340 (21s)
+    [dae] seed 777: best_f1=0.23193 (14s)
+    [V53 checkpoint] saved f2_S3.npz
+[S3 - Distill-MultiDAE]     F1@5: 0.23464  (耗时: 198.3s)
+
+==================== Fold 4/5 ====================
+  [V53] dedup+len row-weight ESS=17577/21610
+    [graph_sim] seed 42: best_f1=0.23985 (12s)
+    [V53 checkpoint] saved f3_tea1.npz
+    [dae] seed 42: best_f1=0.23310 (12s)
+    [V53 checkpoint] saved f3_tea2.npz
+    [graph_sim] seed 42: best_f1=0.24017 (18s)
+    [graph_sim] seed 2026: best_f1=0.24029 (22s)
+    [graph_sim] seed 777: best_f1=0.24175 (20s)
+    [V53 checkpoint] saved f3_S1.npz
+[S1 - Distill-DeepSwiGLUV3] F1@5: 0.24129
+    [graph_sim] seed 42: best_f1=0.23961 (18s)
+    [graph_sim] seed 2026: best_f1=0.24060 (24s)
+    [graph_sim] seed 777: best_f1=0.24014 (21s)
+    [V53 checkpoint] saved f3_S2.npz
+[S2 - Distill-DCNv3]        F1@5: 0.24118
+    [dae] seed 42: best_f1=0.23176 (16s)
+    [dae] seed 2026: best_f1=0.23501 (19s)
+    [dae] seed 777: best_f1=0.23290 (19s)
+    [V53 checkpoint] saved f3_S3.npz
+[S3 - Distill-MultiDAE]     F1@5: 0.23527  (耗时: 202.7s)
+
+==================== Fold 5/5 ====================
+  [V53] dedup+len row-weight ESS=17530/21610
+    [graph_sim] seed 42: best_f1=0.24271 (14s)
+    [V53 checkpoint] saved f4_tea1.npz
+    [dae] seed 42: best_f1=0.23540 (12s)
+    [V53 checkpoint] saved f4_tea2.npz
+    [graph_sim] seed 42: best_f1=0.24171 (24s)
+    [graph_sim] seed 2026: best_f1=0.24245 (21s)
+    [graph_sim] seed 777: best_f1=0.24343 (21s)
+    [V53 checkpoint] saved f4_S1.npz
+[S1 - Distill-DeepSwiGLUV3] F1@5: 0.24323
+    [graph_sim] seed 42: best_f1=0.24195 (22s)
+    [graph_sim] seed 2026: best_f1=0.24316 (25s)
+    [graph_sim] seed 777: best_f1=0.23870 (12s)
+    [V53 checkpoint] saved f4_S2.npz
+[S2 - Distill-DCNv3]        F1@5: 0.24433
+    [dae] seed 42: best_f1=0.23585 (19s)
+    [dae] seed 2026: best_f1=0.23493 (20s)
+    [dae] seed 777: best_f1=0.23664 (17s)
+    [V53 checkpoint] saved f4_S3.npz
+[S3 - Distill-MultiDAE]     F1@5: 0.23688  (耗时: 207.5s)
+
+==================== V53 单模 5-Fold OOF 总结 ====================
+>>> OOF S1(Distill-SwiGLU)    : 0.24291
+>>> OOF S2(Distill-DCNv3)     : 0.24284
+>>> OOF S3(Distill-MultiDAE)  : 0.23695
+
+[V53] saved dedup+len v15 matrices; exiting before legacy blending | 总耗时 1009.1s

@@ -1,0 +1,50 @@
+设备 cuda
+模型池 12 路 | oof (12, 27012, 805)
+
+=== 单模型 OOF ===
+/home/lmy/projects/Herb_Recommendation_2026/run_v13_blend.py:48: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(d > 0, 2 * p * r / d, 0.0)))
+  V13-M1 GraphCF-Ridge    : 0.23380
+  V13-M2 TransV3-ASL      : 0.23688
+  V13-M3 CleanSwiGLU-ASL  : 0.23521
+  V13-M4 DeepSwiGLU-LN    : 0.23888
+  V13-M5 DCNv3-LN         : 0.23667
+  V13-M6 ResidualDAE      : 0.23845
+  V12b-M1 CharBGE-Ridge   : 0.23480
+  V12b-M2 Trans-ASL       : 0.23711
+  V12b-M3 CleanSwiGLU-ASL : 0.23611
+  V12b-M4 DeepSwiGLU-LN   : 0.23873
+  V12b-M5 DCNv2-LN        : 0.23803
+  V12b-M6 MultiDAE        : 0.23871
+
+=== 联合嵌套寻优 ===
+  p=0.95 fold1 best=0.24174
+  p=0.95 fold2 best=0.24083
+  p=0.95 fold3 best=0.24258
+  p=0.95 fold4 best=0.24208
+  p=0.95 fold5 best=0.24168
+Power=0.95 | 嵌套 OOF F1@5: 0.24068
+  p=1.00 fold1 best=0.24169
+  p=1.00 fold2 best=0.24086
+  p=1.00 fold3 best=0.24262
+  p=1.00 fold4 best=0.24208
+  p=1.00 fold5 best=0.24174
+Power=1.00 | 嵌套 OOF F1@5: 0.24071
+  p=1.05 fold1 best=0.24164
+  p=1.05 fold2 best=0.24083
+  p=1.05 fold3 best=0.24263
+  p=1.05 fold4 best=0.24205
+  p=1.05 fold5 best=0.24161
+Power=1.05 | 嵌套 OOF F1@5: 0.24071
+
+>>> 最优嵌套 OOF F1@5: 0.24071 (power=1.05)
+>>> 对比: V12b=0.24178 | V9=0.24106
+>>> 权重: [0.006, 0.027, 0.071, 0.159, 0.098, 0.084, 0.008, 0.048, 0.058, 0.114, 0.258, 0.07]
+
+总耗时 517.3s | 已保存 /home/lmy/projects/Herb_Recommendation_2026/result/submission_v13.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,25]
+2    27014   [22,15,45,83,54]
+3    27015   [83,45,69,80,22]
+4    27016   [22,281,45,77,0]

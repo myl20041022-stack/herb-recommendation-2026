@@ -1,0 +1,61 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+
+==================== Fold 1/5 ====================
+[M1 - MultiScale-GraphRidge]  F1@5: 0.23329
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23722
+[M3 - SetLightGCN-SwiGLU-ASL] F1@5: 0.22989
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.23836
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.23680
+[M6 - SetLightGCN-Trans-LN]   F1@5: 0.23315  (耗时: 272.1s)
+
+==================== Fold 2/5 ====================
+[M1 - MultiScale-GraphRidge]  F1@5: 0.24062
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.24182
+[M3 - SetLightGCN-SwiGLU-ASL] F1@5: 0.23763
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.24161
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.24133
+[M6 - SetLightGCN-Trans-LN]   F1@5: 0.23651  (耗时: 282.4s)
+
+==================== Fold 3/5 ====================
+[M1 - MultiScale-GraphRidge]  F1@5: 0.23419
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23531
+[M3 - SetLightGCN-SwiGLU-ASL] F1@5: 0.23297
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.23612
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.23558
+[M6 - SetLightGCN-Trans-LN]   F1@5: 0.23219  (耗时: 257.9s)
+
+==================== Fold 4/5 ====================
+[M1 - MultiScale-GraphRidge]  F1@5: 0.23193
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23263
+[M3 - SetLightGCN-SwiGLU-ASL] F1@5: 0.22874
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.23994
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.23802
+[M6 - SetLightGCN-Trans-LN]   F1@5: 0.23359  (耗时: 315.1s)
+
+==================== Fold 5/5 ====================
+[M1 - MultiScale-GraphRidge]  F1@5: 0.23334
+[M2 - SetLightGCN-Trans-ASL]  F1@5: 0.23858
+[M3 - SetLightGCN-SwiGLU-ASL] F1@5: 0.23074
+[M4 - DeepSwiGLUV2-LN]        F1@5: 0.23928
+[M5 - SetLightGCN-DCNv2-LN]   F1@5: 0.23689
+[M6 - SetLightGCN-Trans-LN]   F1@5: 0.23551  (耗时: 301.5s)
+
+==================== V11 5-Fold OOF 总结 ====================
+>>> OOF M1 (MultiScale-GraphRidge)  : 0.23467
+>>> OOF M2 (SetLightGCN-Trans-ASL)  : 0.23711
+>>> OOF M3 (SetLightGCN-SwiGLU-ASL) : 0.23199
+>>> OOF M4 (DeepSwiGLUV2-LN)        : 0.23906
+>>> OOF M5 (SetLightGCN-DCNv2-LN)   : 0.23772
+>>> OOF M6 (SetLightGCN-Trans-LN)   : 0.23419
+>>> Best Regularized 6-Model Ensemble (w=[0.002, 0.081, 0.089, 0.393, 0.175, 0.260]) OOF F1@5: 0.24085
+
+全部完成！总耗时: 2924.2s | 已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v11.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,14]
+2    27014   [22,15,45,83,54]
+3    27015   [83,69,45,80,22]
+4    27016   [22,281,77,45,0]

@@ -1,0 +1,41 @@
+=== V12: M4 底座 + 层次贝叶斯 + LightGBM 精排 ===
+train 27012 | test 6753 | items 805
+M4 OOF 单模型 F1@5: 0.23906
+
+=== 折内统计 + EASE 矩阵 ===
+  fold1 done
+  fold2 done
+  fold3 done
+  fold4 done
+  fold5 done
+
+=== 校准 + 层次贝叶斯寻优 ===
+基础融合 OOF F1@5: 0.24052
+Calibrated Hierarchical EB (a=1.0, b=-3.8, tau_ex=5.0, tau_sub=1000000.0) OOF: 0.25052
+
+=== LightGBM 二阶段精排 ===
+特征矩阵: OOF (27012, 30, 18) | TEST (6753, 30, 18)
+  fold1 ranker done
+  fold2 ranker done
+  fold3 ranker done
+  fold4 ranker done
+  fold5 ranker done
+Stage-2 LightGBM OOF F1@5: 0.25347
+
+Final V12 Blend (gamma_lgb=1.00) OOF F1@5: 0.25347
+
+=== V12 总结 ===
+>>> M4 单模型              : 0.23906
+>>> 基础融合               : 0.24052
+>>> + 层次贝叶斯           : 0.25052
+>>> + LightGBM 精排        : 0.25347
+>>> 最终融合 (gamma=1.00): 0.25347
+>>> V8 基准                : 0.25361
+
+总耗时: 99.7s | 已保存: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v12.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,25]
+2    27014   [22,15,45,83,54]
+3    27015   [69,83,45,80,22]
+4    27016   [22,281,77,45,0]

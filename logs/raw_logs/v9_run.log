@@ -1,0 +1,95 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026
+--- README.md (前12行) ---
+   # 中药处方推荐算法竞赛 2026
+   
+   根据一条记录的症状，从805种候选中药中推荐5味药。运行基线后生成 `result/submission.csv`，上传该文件到竞赛平台。
+   
+   比赛时间（北京时间）为 **2026/11/16 19:00 至 2026/12/20 23:59**。
+   
+   ## 运行
+   
+   创建并激活环境：
+   
+   ```bash
+   conda create -n herb2026 python=3.12.2 pip -y
+--- data.py (前12行) ---
+   """读取数据和名称向量，构造0/1标签，生成平台提交CSV。"""
+   import csv
+   import json
+   from pathlib import Path
+   
+   import numpy as np
+   import torch
+   
+   
+   def read_csv(path, columns):
+       with Path(path).open(encoding='utf-8-sig', newline='') as stream:
+           reader = csv.DictReader(stream, strict=True)
+--- baseline.py (前12行) ---
+   import argparse
+   import json
+   import os
+   from pathlib import Path
+   import random
+   
+   os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
+   import numpy as np
+   import torch
+   
+   from data import load_data, load_name_vectors, make_labels, pad_symptoms, write_submission
+   from model import HerbRecommender
+
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+
+==================== Fold 1/5 ====================
+[M1 - MultiScale-Ridge]      F1@5: 0.23331
+[M2 - SetLightGCN-Trans-ASL] F1@5: 0.23625
+[M3 - SetLightGCN-Trans-LN]  F1@5: 0.23348
+[M4 - SetLightGCN-SwiGLU-LN] F1@5: 0.23945
+[M5 - SetLightGCN-SwiGLU-ASL]F1@5: 0.23426  (耗时: 229.0s)
+
+==================== Fold 2/5 ====================
+[M1 - MultiScale-Ridge]      F1@5: 0.24060
+[M2 - SetLightGCN-Trans-ASL] F1@5: 0.24246
+[M3 - SetLightGCN-Trans-LN]  F1@5: 0.23705
+[M4 - SetLightGCN-SwiGLU-LN] F1@5: 0.24132
+[M5 - SetLightGCN-SwiGLU-ASL]F1@5: 0.24183  (耗时: 250.2s)
+
+==================== Fold 3/5 ====================
+[M1 - MultiScale-Ridge]      F1@5: 0.23431
+[M2 - SetLightGCN-Trans-ASL] F1@5: 0.23478
+[M3 - SetLightGCN-Trans-LN]  F1@5: 0.23284
+[M4 - SetLightGCN-SwiGLU-LN] F1@5: 0.23626
+[M5 - SetLightGCN-SwiGLU-ASL]F1@5: 0.23618  (耗时: 233.5s)
+
+==================== Fold 4/5 ====================
+[M1 - MultiScale-Ridge]      F1@5: 0.23176
+[M2 - SetLightGCN-Trans-ASL] F1@5: 0.23200
+[M3 - SetLightGCN-Trans-LN]  F1@5: 0.23198
+[M4 - SetLightGCN-SwiGLU-LN] F1@5: 0.23883
+[M5 - SetLightGCN-SwiGLU-ASL]F1@5: 0.23318  (耗时: 205.9s)
+
+==================== Fold 5/5 ====================
+[M1 - MultiScale-Ridge]      F1@5: 0.23322
+[M2 - SetLightGCN-Trans-ASL] F1@5: 0.23814
+[M3 - SetLightGCN-Trans-LN]  F1@5: 0.23440
+[M4 - SetLightGCN-SwiGLU-LN] F1@5: 0.23845
+[M5 - SetLightGCN-SwiGLU-ASL]F1@5: 0.23599  (耗时: 272.0s)
+
+==================== V9 5-Fold OOF 总结 ====================
+>>> OOF M1 (MultiScale-Ridge)       : 0.23464
+>>> OOF M2 (SetLightGCN-Trans-ASL)  : 0.23673
+>>> OOF M3 (SetLightGCN-Trans-LN)   : 0.23395
+>>> OOF M4 (SetLightGCN-SwiGLU-LN)  : 0.23886
+>>> OOF M5 (SetLightGCN-SwiGLU-ASL) : 0.23629
+>>> Best Regularized 5-Model Ensemble (w=[0.016, 0.079, 0.131, 0.566, 0.208]) OOF F1@5: 0.24106
+
+全部完成！总耗时: 2030.2s | 已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v9.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,25]
+2    27014   [22,15,45,83,54]
+3    27015   [83,69,45,80,22]
+4    27016   [22,281,77,45,0]

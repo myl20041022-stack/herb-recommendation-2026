@@ -1,0 +1,29 @@
+运行设备: cuda | CatBoost=True, XGBoost=True | 启动 V39 (多尺度IDF-EASE + 2-hop君臣配伍三族树重排)...
+共享字符词表维度: 709
+  Fold 1/5 EASE done (4s)
+  Fold 2/5 EASE done (5s)
+  Fold 3/5 EASE done (5s)
+  Fold 4/5 EASE done (5s)
+  Fold 5/5 EASE done (6s)
+>>> [V39-E1 IDF-EASE (reg=50)]  标尺A: 0.20231 | 标尺B: 0.20188
+>>> [V39-E2 HiReg-EASE (reg=120)] 标尺A: 0.20313 | 标尺B: 0.20269
+模型池 M=20
+  Fold 1 greedy done (41s)
+  Fold 2 greedy done (60s)
+  Fold 3 greedy done (79s)
+  Fold 4 greedy done (97s)
+  Fold 5 greedy done (116s)
+>>> [20路一阶段新底座] 标尺A: 0.24220 (原 0.24220) | 标尺B: 0.24270 (原 0.24270) | IDF/HiReg权重: 0.000, 0.000
+  Fold 1 rerank done (249s)
+  Fold 2 rerank done (359s)
+  Fold 3 rerank done (294s)
+  Fold 4 rerank done (286s)
+  Fold 5 rerank done (466s)
+
+>>> V39_rerank 严格嵌套双标尺 | 标尺A: 0.24225 (原 0.24226) | 标尺B: 0.24276 | 各折 alpha: [0.095, 0.095, 0.095, 0.095, 0.095] | 耗时: 1776.5s
+已保存: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v39_rerank.csv
+差异拆解 (vs V28_rerank 0.192988): 字符串不同=255/6753 | 真正换药(集合不同)=44 (0.65%) | 仅顺位微调=211
+  stage1 集中度 Top10: 59.4% | 药材数 202
+  rerank 集中度 Top10: 59.5% | 药材数 202
+
+总耗时: 1777.0s

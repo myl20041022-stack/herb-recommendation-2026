@@ -1,0 +1,19 @@
+原训练环境（开发阶段）
+========================================
+Python 3.10.22
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+驱动: 581.83
+依赖: 见 requirements.txt
+
+最终复现环境（2026-12-28，仅运行 final_v106b.py）
+========================================
+OS: Windows-11-10.0.26300-SP0
+Python: 3.12.16
+torch: 2.15.0+cpu（cuda_available=False）
+numpy: 2.5.4
+pandas: 3.1.1
+scipy: 1.18.1
+scikit-learn: 1.9.1
+耗时: 约 9 秒（纯 CPU，仅读缓存）
+输出: 6,753 行，Top-10=59.64%，cov=218
+与提交文件逐行集合差异: 0（2 行仅顺序不同）

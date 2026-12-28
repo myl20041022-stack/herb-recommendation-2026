@@ -1,0 +1,12 @@
+﻿START V58 21:35:48
+END V58 rc=0 21:37:45
+已保存 V58 分数矩阵: /home/lmy/projects/Herb_Recommendation_2026/result/v58/v58_scores.npz | avg_alpha=0.284
+已保存 V58 候选:
+  1. /home/lmy/projects/Herb_Recommendation_2026/result/v58/submission_v58_stage1.csv 
+  2. /home/lmy/projects/Herb_Recommendation_2026/result/v58/submission_v58_rerank.csv
+START V59 21:37:45
+END V59 rc=0 21:39:31
+已保存 V59 分数矩阵: /home/lmy/projects/Herb_Recommendation_2026/result/v59/v59_scores.npz | avg_alpha=0.252
+已保存 V59 候选:
+  1. /home/lmy/projects/Herb_Recommendation_2026/result/v59/submission_v59_stage1.csv 
+  2. /home/lmy/projects/Herb_Recommendation_2026/result/v59/submission_v59_rerank.csv

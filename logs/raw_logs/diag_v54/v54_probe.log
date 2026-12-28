@@ -1,0 +1,26 @@
+﻿V52 base stage1=0.24411 LR0.1=0.23974
+nonzero weights: {'v12b-M3': 0.0167, 'v12b-M4': 0.1633, 'v12b-M5': 0.09, 'v12b-M6': 0.1733, 'v13-M2': 0.0067, 'v13-M3': 0.0567, 'v13-M4': 0.0333, 'v13-M5': 0.0033, 'v13-M6': 0.0667, 'v15-S1': 0.15, 'v15-S2': 0.01, 'v15-S3': 0.0367, 'v26-M2': 0.09, 'v26-M3': 0.1033}
+
+=== revert single model to ORIGINAL (V52 base) ===
+v12b-M3 -> orig        stage1=0.24393 (-0.00017) LR0.1=-0.00021 exp_w=+0.00001 changed=46 top10=59.60%
+v12b-M6 -> orig        stage1=0.24384 (-0.00027) LR0.1=-0.00025 exp_w=-0.00008 changed=212 top10=59.65%
+v13-M2 -> orig         stage1=0.24410 (-0.00001) LR0.1=+0.00001 exp_w=+0.00001 changed=13 top10=59.69%
+v13-M3 -> orig         stage1=0.24405 (-0.00006) LR0.1=-0.00002 exp_w=+0.00003 changed=105 top10=59.65%
+v13-M6 -> orig         stage1=0.24410 (-0.00000) LR0.1=+0.00003 exp_w=+0.00004 changed=82 top10=59.63%
+v26-M2 -> orig         stage1=0.24393 (-0.00017) LR0.1=-0.00031 exp_w=-0.00002 changed=168 top10=59.63%
+v26-M3 -> orig         stage1=0.24343 (-0.00067) LR0.1=-0.00080 exp_w=-0.00035 changed=457 top10=60.14%
+best revert: [(-4.521596890719513e-06, 'v13-M6'), (-7.187587380704151e-06, 'v13-M2'), (-5.609860391579209e-05, 'v13-M3')]
+
+=== v26-M1 substitutions (V52 base) ===
+v26-M1 orig -> M2      stage1=0.24372 (-0.00039) LR0.1=-0.00037 exp_w=+0.00000 changed=431 top10=59.85%
+v26-M1 orig -> M3      stage1=0.24319 (-0.00091) LR0.1=-0.00101 exp_w=-0.00050 changed=596 top10=60.56%
+v26-M1 dedup -> M2     stage1=0.24411 (+0.00000) LR0.1=-0.00013 exp_w=+0.00004 changed=369 top10=59.65%
+v26-M1 dedup -> M3     stage1=0.24341 (-0.00070) LR0.1=-0.00075 exp_w=-0.00026 changed=445 top10=60.35%
+v26-M1 dedup+len -> M2 stage1=0.24421 (+0.00011) LR0.1=+0.00009 exp_w=+0.00007 changed=244 top10=59.73%
+v26-M1 dedup+len -> M3 stage1=0.24354 (-0.00056) LR0.1=-0.00079 exp_w=-0.00028 changed=511 top10=60.35%
+
+=== small weight perturbations (fixed fold_ws scaled) ===
+boost +0.01: stage1=0.24419 (+0.00008) LR0.1=+0.00028 changed=106 top10=59.56%
+boost +0.02: stage1=0.24416 (+0.00005) LR0.1=+0.00006 changed=268 top10=59.27%
+boost +0.04: stage1=0.24401 (-0.00009) LR0.1=+0.00001 changed=499 top10=58.83%
+boost +0.06: stage1=0.24384 (-0.00026) LR0.1=-0.00024 changed=749 top10=58.43%

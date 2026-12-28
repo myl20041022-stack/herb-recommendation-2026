@@ -1,0 +1,138 @@
+运行设备: cuda
+clean feature dim = 1652
+
+==================== Fold 1/5 ====================
+    [T1] seed 42: best_f1=0.23807 (12s)
+    [T1] seed 2026: best_f1=0.23745 (11s)
+    [T2] seed 42: best_f1=0.23173 (6s)
+    [T2] seed 2026: best_f1=0.23226 (8s)
+    [T3] seed 42: best_f1=0.23701 (12s)
+    [T3] seed 2026: best_f1=0.23632 (11s)
+  [fold 1] 教师集成完成 (62s)
+    [S1] seed 42: best_f1=0.23884 (25s)
+    [S1] seed 2026: best_f1=0.23697 (12s)
+    [S1] seed 777: best_f1=0.23711 (12s)
+[S1 - Gen2-DeepSwiGLUV3]      F1@5: 0.23972
+    [S2] seed 42: best_f1=0.23609 (23s)
+    [S2] seed 2026: best_f1=0.23574 (17s)
+    [S2] seed 777: best_f1=0.23288 (11s)
+[S2 - Gen2-DCN3Cross]         F1@5: 0.23779
+    [S3] seed 42: best_f1=0.23801 (21s)
+    [S3] seed 2026: best_f1=0.23796 (19s)
+    [S3] seed 777: best_f1=0.23916 (20s)
+[S3 - Gen2-MultiDAE-448]      F1@5: 0.23928  (耗时: 222.4s)
+  [fold 1] 检查点已保存 (223s)
+
+==================== Fold 2/5 ====================
+    [T1] seed 42: best_f1=0.23986 (8s)
+    [T1] seed 2026: best_f1=0.23811 (6s)
+    [T2] seed 42: best_f1=0.23274 (5s)
+    [T2] seed 2026: best_f1=0.23386 (4s)
+    [T3] seed 42: best_f1=0.24145 (13s)
+    [T3] seed 2026: best_f1=0.24280 (13s)
+  [fold 2] 教师集成完成 (50s)
+    [S1] seed 42: best_f1=0.24116 (12s)
+    [S1] seed 2026: best_f1=0.23752 (8s)
+    [S1] seed 777: best_f1=0.23953 (9s)
+[S1 - Gen2-DeepSwiGLUV3]      F1@5: 0.24105
+    [S2] seed 42: best_f1=0.23911 (19s)
+    [S2] seed 2026: best_f1=0.23657 (10s)
+    [S2] seed 777: best_f1=0.23827 (17s)
+[S2 - Gen2-DCN3Cross]         F1@5: 0.24026
+    [S3] seed 42: best_f1=0.24198 (23s)
+    [S3] seed 2026: best_f1=0.24260 (19s)
+    [S3] seed 777: best_f1=0.24204 (22s)
+[S3 - Gen2-MultiDAE-448]      F1@5: 0.24273  (耗时: 190.5s)
+  [fold 2] 检查点已保存 (191s)
+
+==================== Fold 3/5 ====================
+    [T1] seed 42: best_f1=0.23462 (13s)
+    [T1] seed 2026: best_f1=0.23419 (12s)
+    [T2] seed 42: best_f1=0.22947 (9s)
+    [T2] seed 2026: best_f1=0.23285 (6s)
+    [T3] seed 42: best_f1=0.23484 (13s)
+    [T3] seed 2026: best_f1=0.23407 (10s)
+  [fold 3] 教师集成完成 (63s)
+    [S1] seed 42: best_f1=0.23530 (19s)
+    [S1] seed 2026: best_f1=0.23597 (23s)
+    [S1] seed 777: best_f1=0.23235 (10s)
+[S1 - Gen2-DeepSwiGLUV3]      F1@5: 0.23468
+    [S2] seed 42: best_f1=0.23314 (20s)
+    [S2] seed 2026: best_f1=0.23231 (17s)
+    [S2] seed 777: best_f1=0.23084 (10s)
+[S2 - Gen2-DCN3Cross]         F1@5: 0.23455
+    [S3] seed 42: best_f1=0.23568 (18s)
+    [S3] seed 2026: best_f1=0.23601 (17s)
+    [S3] seed 777: best_f1=0.23515 (21s)
+[S3 - Gen2-MultiDAE-448]      F1@5: 0.23637  (耗时: 218.9s)
+  [fold 3] 检查点已保存 (219s)
+
+==================== Fold 4/5 ====================
+    [T1] seed 42: best_f1=0.23533 (13s)
+    [T1] seed 2026: best_f1=0.23767 (13s)
+    [T2] seed 42: best_f1=0.23377 (11s)
+    [T2] seed 2026: best_f1=0.23396 (11s)
+    [T3] seed 42: best_f1=0.23536 (13s)
+    [T3] seed 2026: best_f1=0.23490 (12s)
+  [fold 4] 教师集成完成 (73s)
+    [S1] seed 42: best_f1=0.23859 (21s)
+    [S1] seed 2026: best_f1=0.23723 (23s)
+    [S1] seed 777: best_f1=0.23782 (21s)
+[S1 - Gen2-DeepSwiGLUV3]      F1@5: 0.23928
+    [S2] seed 42: best_f1=0.23437 (15s)
+    [S2] seed 2026: best_f1=0.22801 (7s)
+    [S2] seed 777: best_f1=0.23266 (14s)
+[S2 - Gen2-DCN3Cross]         F1@5: 0.23546
+    [S3] seed 42: best_f1=0.23520 (17s)
+    [S3] seed 2026: best_f1=0.23408 (22s)
+    [S3] seed 777: best_f1=0.23476 (19s)
+[S3 - Gen2-MultiDAE-448]      F1@5: 0.23539  (耗时: 233.0s)
+  [fold 4] 检查点已保存 (233s)
+
+==================== Fold 5/5 ====================
+    [T1] seed 42: best_f1=0.23430 (7s)
+    [T1] seed 2026: best_f1=0.23732 (15s)
+    [T2] seed 42: best_f1=0.23278 (10s)
+    [T2] seed 2026: best_f1=0.23218 (6s)
+    [T3] seed 42: best_f1=0.23818 (14s)
+    [T3] seed 2026: best_f1=0.23755 (14s)
+  [fold 5] 教师集成完成 (67s)
+    [S1] seed 42: best_f1=0.23962 (22s)
+    [S1] seed 2026: best_f1=0.23160 (6s)
+    [S1] seed 777: best_f1=0.23880 (22s)
+[S1 - Gen2-DeepSwiGLUV3]      F1@5: 0.24033
+    [S2] seed 42: best_f1=0.23512 (20s)
+    [S2] seed 2026: best_f1=0.23439 (13s)
+    [S2] seed 777: best_f1=0.23287 (10s)
+[S2 - Gen2-DCN3Cross]         F1@5: 0.23802
+    [S3] seed 42: best_f1=0.23832 (21s)
+    [S3] seed 2026: best_f1=0.23865 (20s)
+    [S3] seed 777: best_f1=0.23815 (22s)
+[S3 - Gen2-MultiDAE-448]      F1@5: 0.23915  (耗时: 223.9s)
+  [fold 5] 检查点已保存 (224s)
+
+==================== V18 单模 5-Fold OOF 总结 ====================
+>>> OOF S1(Gen2-SwiGLU)         : 0.23901
+>>> OOF S2(Gen2-DCN3)           : 0.23722
+>>> OOF S3(Gen2-MultiDAE448)    : 0.23859
+
+精英池 M = 15 | oof_all (15, 27012, 805) (1.22 GiB)
+Power=1.03 | 精英15模型池嵌套 5-Fold OOF F1@5: 0.24159
+Power=1.05 | 精英15模型池嵌套 5-Fold OOF F1@5: 0.24165
+Power=1.07 | 精英15模型池嵌套 5-Fold OOF F1@5: 0.24178
+
+>>> 最终最优嵌套 OOF F1@5: 0.24178 (power=1.07 | 原最佳: 0.24218)
+  * v12b-M3(0.23611)        : 0.048
+  * v12b-M4(0.23873)        : 0.149
+  * v12b-M5(0.23803)        : 0.069
+  * v12b-M6(0.23871)        : 0.218
+  * v13-M4(0.23888)         : 0.072
+  * v13-M5(0.23667)         : 0.017
+  * v13-M6(0.23845)         : 0.056
+  * v15-M1(0.24002)         : 0.175
+  * v15-M2(0.23769)         : 0.017
+  * v15-M3(0.23854)         : 0.106
+  * v18-M1(0.23901)         : 0.037
+  * v18-M2(0.23722)         : 0.013
+  * v18-M3(0.23859)         : 0.020
+全部完成！总耗时: 1283.6s | 已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v18.csv

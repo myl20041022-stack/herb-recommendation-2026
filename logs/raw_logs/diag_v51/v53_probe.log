@@ -1,0 +1,10 @@
+﻿V52 base stage1=0.24411 LR0.1=0.23974
+v12b-M2 len  stage1=0.24411 (+0.00000) LR0.1=+0.00000 exp_w=+0.00000 changed=0 top10=59.70%
+v12b-M3 len  stage1=0.24411 (+0.00000) LR0.1=+0.00000 exp_w=+0.00000 changed=0 top10=59.70%
+v12b-M6 len  stage1=0.24365 (-0.00045) LR0.1=-0.00063 exp_w=-0.00021 changed=392 top10=60.14%
+v13-M2 len   stage1=0.24411 (+0.00000) LR0.1=+0.00000 exp_w=+0.00000 changed=0 top10=59.70%
+v13-M3 len   stage1=0.24405 (-0.00005) LR0.1=+0.00002 exp_w=+0.00003 changed=66 top10=59.85%
+v13-M6 len   stage1=0.24411 (+0.00001) LR0.1=-0.00000 exp_w=+0.00002 changed=16 top10=59.74%
+v26-M2 len   stage1=0.24405 (-0.00005) LR0.1=-0.00001 exp_w=+0.00003 changed=188 top10=59.78%
+v26-M3 len   stage1=0.24394 (-0.00017) LR0.1=-0.00024 exp_w=-0.00000 changed=376 top10=59.96%
+v15-S1 dedup stage1=0.24341 (-0.00069)

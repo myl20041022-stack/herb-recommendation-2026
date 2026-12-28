@@ -1,0 +1,52 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+症状词根维度: 236 | 草药词根维度: 488
+
+==================== Fold 1/5 ====================
+  [V46] dedup row-weight ESS=19051/21609
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23244
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23736
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23415
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24192
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.24067
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23881  (耗时: 271.6s)
+
+==================== Fold 2/5 ====================
+  [V46] dedup row-weight ESS=19059/21609
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23946
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.24125
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.24022
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24322
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.24298
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.24346  (耗时: 244.6s)
+
+==================== Fold 3/5 ====================
+  [V46] dedup row-weight ESS=19054/21610
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23337
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23632
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23571
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.23893
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.23832
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23585  (耗时: 283.3s)
+
+==================== Fold 4/5 ====================
+  [V46] dedup row-weight ESS=19065/21610
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23054
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23300
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23319
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24134
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.23918
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23501  (耗时: 265.2s)
+
+==================== Fold 5/5 ====================
+  [V46] dedup row-weight ESS=19039/21610
+[M1 - GraphCF-CharBGE-Ridge]   F1@5: 0.23320
+[M2 - SetLightGCN-TransV3-ASL] F1@5: 0.23637
+[M3 - Clean-SwiGLUV3-ASL]      F1@5: 0.23449
+[M4 - DeepSwiGLUV3-LN]         F1@5: 0.24275
+[M5 - SetLightGCN-DCNv3-LN]    F1@5: 0.24281
+[M6 - Residual-MultiDAE-TTA]   F1@5: 0.23728  (耗时: 274.7s)
+
+[V46] saved dedup v13 matrices; exiting before legacy blending

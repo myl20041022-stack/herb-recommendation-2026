@@ -1,0 +1,6 @@
+﻿alpha=0.14 OOF=0.24439 (vs0.14 +0.00000) exp_w=+0.00000 changed_vs_V55=0 top10=59.61%
+alpha=0.18 OOF=0.24447 (vs0.14 +0.00008) exp_w=-0.00000 changed_vs_V55=64 top10=59.53%
+alpha=0.20 OOF=0.24448 (vs0.14 +0.00009) exp_w=-0.00001 changed_vs_V55=123 top10=59.64%
+alpha=0.24 OOF=0.24447 (vs0.14 +0.00008) exp_w=+0.00002 changed_vs_V55=202 top10=59.70%
+alpha=0.28 OOF=0.24457 (vs0.14 +0.00019) exp_w=+0.00014 changed_vs_V55=284 top10=59.70%
+alpha=0.30 OOF=0.24462 (vs0.14 +0.00023) exp_w=+0.00012 changed_vs_V55=327 top10=59.65%

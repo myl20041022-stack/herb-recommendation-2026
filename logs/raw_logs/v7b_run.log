@@ -1,0 +1,56 @@
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  项目目录: /home/lmy/projects/Herb_Recommendation_2026
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+  将输出 tau: [5.0, 12.0]
+user_features 列: ['user_id', 'symptom_ids']
+items 列: ['item_id', 'herb_name']
+symptoms 列: ['symptom_id', 'symptom_name']
+
+==================== Fold 1/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.23328
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.23714
+[M3 - LightGCN-Trans-LN]     F1@5: 0.23115
+[M4 - LightGCN-SwiGLU]       F1@5: 0.23574  (耗时: 238.2s)
+
+==================== Fold 2/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.24112
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.24164
+[M3 - LightGCN-Trans-LN]     F1@5: 0.23625
+[M4 - LightGCN-SwiGLU]       F1@5: 0.24023  (耗时: 179.5s)
+
+==================== Fold 3/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.23480
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.23536
+[M3 - LightGCN-Trans-LN]     F1@5: 0.22944
+[M4 - LightGCN-SwiGLU]       F1@5: 0.23504  (耗时: 160.1s)
+
+==================== Fold 4/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.23094
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.23306
+[M3 - LightGCN-Trans-LN]     F1@5: 0.22943
+[M4 - LightGCN-SwiGLU]       F1@5: 0.23771  (耗时: 243.6s)
+
+==================== Fold 5/5 ====================
+[M1 - Ridge+BGE]             F1@5: 0.23357
+[M2 - LightGCN-Trans-ASL]    F1@5: 0.23747
+[M3 - LightGCN-Trans-LN]     F1@5: 0.23242
+[M4 - LightGCN-SwiGLU]       F1@5: 0.23761  (耗时: 208.4s)
+
+==================== V7 5-Fold OOF 总结 ====================
+>>> OOF M1 (Ridge+BGE)            : 0.23474
+>>> OOF M2 (LightGCN-Trans-ASL)   : 0.23693
+>>> OOF M3 (LightGCN-Trans-LN)    : 0.23174
+>>> OOF M4 (LightGCN-SwiGLU)      : 0.23726
+>>> Best 4-Model Ensemble (w=[0.047, 0.043, 0.263, 0.647]) OOF F1@5: 0.24020
+
+>>> 全量统计: 测试集症状组合在训练集的出现次数分布
+    n_S=0 (未见过)     :  1208 条 (17.89%)
+    n_S=1           :   301 条 ( 4.46%)
+    n_S=2-4         :   368 条 ( 5.45%)
+    n_S>=5          :  4876 条 (72.20%)
+>>> tau=  5.0 -> submission_v7.csv
+>>> tau= 12.0 -> submission_v7_tau12.csv
+>>> 中间结果已保存: /home/lmy/projects/Herb_Recommendation_2026/result/v7_artifacts.npz
+
+全部完成！总耗时: 1670.4s

@@ -1,0 +1,24 @@
+﻿
+===== forward_0 rows 13506..20258 =====
+  unweighted     ESS=   6753 | list=0.21448 f1=0.21821 unique=0.21994 blend=0.21996
+  NB(test/val)   ESS=   1304 | list=0.21443 f1=0.21875 unique=0.22533 blend=0.22098
+  LR-C0.01       ESS=   6557 | list=0.21344 f1=0.21702 unique=0.21889 blend=0.21878
+  LR-C0.1        ESS=   5001 | list=0.21136 f1=0.21430 unique=0.21704 blend=0.21650
+  LR-C1          ESS=   2163 | list=0.20866 f1=0.21012 unique=0.21539 blend=0.21330
+
+===== forward_1 rows 20259..27011 =====
+  unweighted     ESS=   6753 | list=0.21723 f1=0.22253 unique=0.22498 blend=0.22495
+  NB(test/val)   ESS=    634 | list=0.23155 f1=0.23233 unique=0.23428 blend=0.23280
+  LR-C0.01       ESS=   6585 | list=0.21593 f1=0.22124 unique=0.22357 blend=0.22363
+  LR-C0.1        ESS=   5456 | list=0.21289 f1=0.21845 unique=0.22054 blend=0.22073
+  LR-C1          ESS=   3086 | list=0.20860 f1=0.21471 unique=0.21672 blend=0.21684
+
+V28 OOF unweighted     ESS=  27012 weighted F1=0.24226
+
+V28 OOF NB(test/train) ESS=  13455 weighted F1=0.25776
+
+V28 OOF LR-C0.01       ESS=  25475 weighted F1=0.24081
+
+V28 OOF LR-C0.1        ESS=  16070 weighted F1=0.23805
+
+V28 OOF LR-C1          ESS=   3495 weighted F1=0.23295

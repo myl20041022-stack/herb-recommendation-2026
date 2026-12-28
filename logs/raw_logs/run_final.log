@@ -1,0 +1,114 @@
+﻿��ǰ�����豸: CPU (������ 16 �̼߳���)
+����������Ԥ������ɣ���ʱ: 1.10s
+
+==================== Fold 1/5 ====================
+[M1 - Ridge+BGE]          F1@5: 0.23328
+    [ep 01/25] 12s/epoch
+    [ep 05/25] 14s/epoch
+    [ep 10/25] 15s/epoch
+    [ep 15/25] 15s/epoch
+    [ep 20/25] 15s/epoch
+    [ep 25/25] 15s/epoch
+[M2 - LightGCN-Trans-ASL] F1@5: 0.23395
+    [ep 01/25] 13s/epoch
+    [ep 05/25] 15s/epoch
+    [ep 10/25] 15s/epoch
+    [ep 15/25] 15s/epoch
+    [ep 20/25] 15s/epoch
+[M3 - LightGCN-Trans-LN]  F1@5: 0.22596
+    [ep 01/25] 2s/epoch
+    [ep 05/25] 2s/epoch
+    [ep 10/25] 2s/epoch
+[M4 - LightGCN-ResMLP]    F1@5: 0.23295  (�����ܺ�ʱ: 732.7s)
+
+==================== Fold 2/5 ====================
+[M1 - Ridge+BGE]          F1@5: 0.24112
+    [ep 01/25] 14s/epoch
+    [ep 05/25] 28s/epoch
+    [ep 10/25] 37s/epoch
+    [ep 15/25] 22s/epoch
+    [ep 20/25] 40s/epoch
+[M2 - LightGCN-Trans-ASL] F1@5: 0.23749
+    [ep 01/25] 21s/epoch
+    [ep 05/25] 27s/epoch
+    [ep 10/25] 61s/epoch
+    [ep 15/25] 59s/epoch
+    [ep 20/25] 28s/epoch
+    [ep 25/25] 17s/epoch
+[M3 - LightGCN-Trans-LN]  F1@5: 0.23082
+    [ep 01/25] 2s/epoch
+    [ep 05/25] 2s/epoch
+    [ep 10/25] 2s/epoch
+[M4 - LightGCN-ResMLP]    F1@5: 0.23815  (�����ܺ�ʱ: 3620.4s)
+
+==================== Fold 3/5 ====================
+[M1 - Ridge+BGE]          F1@5: 0.23480
+    [ep 01/25] 19s/epoch
+    [ep 05/25] 15s/epoch
+    [ep 10/25] 14s/epoch
+    [ep 15/25] 15s/epoch
+    [ep 20/25] 15s/epoch
+    [ep 25/25] 15s/epoch
+[M2 - LightGCN-Trans-ASL] F1@5: 0.23193
+    [ep 01/25] 13s/epoch
+    [ep 05/25] 13s/epoch
+[M3 - LightGCN-Trans-LN]  F1@5: 0.22071
+    [ep 01/25] 2s/epoch
+    [ep 05/25] 2s/epoch
+    [ep 10/25] 2s/epoch
+    [ep 15/25] 2s/epoch
+[M4 - LightGCN-ResMLP]    F1@5: 0.23168  (�����ܺ�ʱ: 536.5s)
+
+==================== Fold 4/5 ====================
+[M1 - Ridge+BGE]          F1@5: 0.23094
+    [ep 01/25] 15s/epoch
+    [ep 05/25] 14s/epoch
+    [ep 10/25] 14s/epoch
+    [ep 15/25] 19s/epoch
+    [ep 20/25] 25s/epoch
+[M2 - LightGCN-Trans-ASL] F1@5: 0.22923
+    [ep 01/25] 22s/epoch
+    [ep 05/25] 28s/epoch
+[M3 - LightGCN-Trans-LN]  F1@5: 0.21971
+    [ep 01/25] 2s/epoch
+    [ep 05/25] 2s/epoch
+    [ep 10/25] 2s/epoch
+    [ep 15/25] 2s/epoch
+    [ep 20/25] 2s/epoch
+[M4 - LightGCN-ResMLP]    F1@5: 0.23420  (�����ܺ�ʱ: 608.0s)
+
+==================== Fold 5/5 ====================
+[M1 - Ridge+BGE]          F1@5: 0.23357
+    [ep 01/25] 12s/epoch
+    [ep 05/25] 15s/epoch
+    [ep 10/25] 15s/epoch
+    [ep 15/25] 28s/epoch
+    [ep 20/25] 18s/epoch
+    [ep 25/25] 15s/epoch
+[M2 - LightGCN-Trans-ASL] F1@5: 0.23351
+    [ep 01/25] 13s/epoch
+    [ep 05/25] 28s/epoch
+    [ep 10/25] 13s/epoch
+    [ep 15/25] 17s/epoch
+[M3 - LightGCN-Trans-LN]  F1@5: 0.22680
+    [ep 01/25] 2s/epoch
+    [ep 05/25] 2s/epoch
+    [ep 10/25] 2s/epoch
+    [ep 15/25] 2s/epoch
+[M4 - LightGCN-ResMLP]    F1@5: 0.23360  (�����ܺ�ʱ: 734.7s)
+
+==================== 5-Fold OOF �ܽ� ====================
+>>> OOF M1 (Ridge+BGE):          0.23474
+>>> OOF M2 (LightGCN-Trans-ASL): 0.23322
+>>> OOF M3 (LightGCN-Trans-LN):  0.22480
+>>> OOF M4 (LightGCN-ResMLP):    0.23412
+>>> Best 4-Model Ensemble (w=(0.05, 0.15, 0.35, 0.45)) OOF F1@5: 0.23765
+>>> After Co-occurrence Re-ranking (alpha=0.0) OOF F1@5: 0.23765
+
+ȫ����ɣ��ܺ�ʱ: 6247.8s���ѱ�����: D:/Jupyter/Herb_Recommendation_2026\outputs\submission_v3.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,75]
+1    27013     [0,2,39,26,25]
+2    27014   [22,15,45,54,83]
+3    27015   [83,69,45,80,22]
+4    27016   [281,22,77,45,1]

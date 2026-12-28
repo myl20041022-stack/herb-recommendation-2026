@@ -1,0 +1,55 @@
+使用数据目录: /home/lmy/projects/Herb_Recommendation_2026
+当前运行设备: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU  显存: 4.00 GB  torch: 2.5.1+cu121
+  BATCH_SIZE: 256  MAX_SEQ_LEN: 16  SEEDS: [42, 2026, 777]
+
+==================== Fold 1/5 ====================
+[M1 - MultiScale-GraphRidge] F1@5: 0.23329
+[M2 - SetTransV2-ASL]        F1@5: 0.23492
+[M3 - DeepSwiGLUV2-LN]       F1@5: 0.23977
+[M4 - DeepSwiGLUV2-ASL]      F1@5: 0.23155
+[M5 - SetLightGCN-DCNv2-LN]  F1@5: 0.23838  (耗时: 205.0s)
+
+==================== Fold 2/5 ====================
+[M1 - MultiScale-GraphRidge] F1@5: 0.24062
+[M2 - SetTransV2-ASL]        F1@5: 0.24168
+[M3 - DeepSwiGLUV2-LN]       F1@5: 0.24299
+[M4 - DeepSwiGLUV2-ASL]      F1@5: 0.23895
+[M5 - SetLightGCN-DCNv2-LN]  F1@5: 0.24194  (耗时: 203.1s)
+
+==================== Fold 3/5 ====================
+[M1 - MultiScale-GraphRidge] F1@5: 0.23419
+[M2 - SetTransV2-ASL]        F1@5: 0.23420
+[M3 - DeepSwiGLUV2-LN]       F1@5: 0.23628
+[M4 - DeepSwiGLUV2-ASL]      F1@5: 0.23433
+[M5 - SetLightGCN-DCNv2-LN]  F1@5: 0.23526  (耗时: 196.3s)
+
+==================== Fold 4/5 ====================
+[M1 - MultiScale-GraphRidge] F1@5: 0.23193
+[M2 - SetTransV2-ASL]        F1@5: 0.23194
+[M3 - DeepSwiGLUV2-LN]       F1@5: 0.23868
+[M4 - DeepSwiGLUV2-ASL]      F1@5: 0.23181
+[M5 - SetLightGCN-DCNv2-LN]  F1@5: 0.23900  (耗时: 214.8s)
+
+==================== Fold 5/5 ====================
+[M1 - MultiScale-GraphRidge] F1@5: 0.23334
+[M2 - SetTransV2-ASL]        F1@5: 0.23584
+[M3 - DeepSwiGLUV2-LN]       F1@5: 0.24003
+[M4 - DeepSwiGLUV2-ASL]      F1@5: 0.23301
+[M5 - SetLightGCN-DCNv2-LN]  F1@5: 0.23885  (耗时: 211.6s)
+
+==================== V10 5-Fold OOF 总结 ====================
+>>> OOF M1 (MultiScale-GraphRidge)  : 0.23467
+>>> OOF M2 (SetTransV2-ASL)         : 0.23572
+>>> OOF M3 (DeepSwiGLUV2-LN)        : 0.23955
+>>> OOF M4 (DeepSwiGLUV2-ASL)       : 0.23393
+>>> OOF M5 (SetLightGCN-DCNv2-LN)   : 0.23869
+>>> Best Regularized 5-Model Ensemble (w=[0.018, 0.096, 0.595, 0.050, 0.241]) OOF F1@5: 0.24078
+
+全部完成！总耗时: 2160.9s | 已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v10.csv
+   user_id           item_ids
+0    27012  [22,71,197,50,83]
+1    27013     [0,2,39,26,14]
+2    27014   [22,15,45,83,54]
+3    27015   [83,45,69,80,22]
+4    27016   [22,281,77,45,0]

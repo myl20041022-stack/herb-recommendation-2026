@@ -1,0 +1,27 @@
+当前运行设备: cuda | 成功加载 15 路模型
+/home/lmy/projects/Herb_Recommendation_2026/run_v15_bagged.py:40: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+rank_alpha=0.00 | power=1.02 | Bagged 嵌套 5-Fold OOF F1@5: 0.24203
+rank_alpha=0.00 | power=1.05 | Bagged 嵌套 5-Fold OOF F1@5: 0.24212
+rank_alpha=0.00 | power=1.08 | Bagged 嵌套 5-Fold OOF F1@5: 0.24183
+rank_alpha=0.08 | power=1.02 | Bagged 嵌套 5-Fold OOF F1@5: 0.24211
+rank_alpha=0.08 | power=1.05 | Bagged 嵌套 5-Fold OOF F1@5: 0.24185
+rank_alpha=0.08 | power=1.08 | Bagged 嵌套 5-Fold OOF F1@5: 0.24191
+rank_alpha=0.15 | power=1.02 | Bagged 嵌套 5-Fold OOF F1@5: 0.24205
+rank_alpha=0.15 | power=1.05 | Bagged 嵌套 5-Fold OOF F1@5: 0.24187
+rank_alpha=0.15 | power=1.08 | Bagged 嵌套 5-Fold OOF F1@5: 0.24184
+
+>>> 最优 Bagged 嵌套 OOF F1@5: 0.24212 (power=1.05, rank_alpha=0.0, 原最佳: 0.24218)
+  * v12b-M3     : 0.018
+  * v12b-M4     : 0.177
+  * v12b-M5     : 0.080
+  * v12b-M6     : 0.143
+  * v13-M2      : 0.006
+  * v13-M3      : 0.066
+  * v13-M4      : 0.078
+  * v13-M5      : 0.013
+  * v13-M6      : 0.083
+  * v15-M1      : 0.194
+  * v15-M2      : 0.016
+  * v15-M3      : 0.119
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v15_bagged.csv

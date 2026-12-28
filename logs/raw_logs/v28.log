@@ -1,0 +1,14 @@
+运行设备: cuda | 启动 V28 (0.24220 新底座 + 12维凝练共识重排)...
+共享字符词表维度: 709
+模型池 M=18 | oof_all 1.46 GiB
+一阶段 18 路强模型底座 嵌套 OOF F1@5: 0.24220 (耗时 97.4s)
+已保存纯一阶段版: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v28_stage1.csv
+Fold 1/5 完成 (耗时 8.5s)
+Fold 2/5 完成 (耗时 7.7s)
+Fold 3/5 完成 (耗时 10.8s)
+Fold 4/5 完成 (耗时 11.4s)
+Fold 5/5 完成 (耗时 15.1s)
+>>> V28 凝练特征重排 严格嵌套 5-Fold OOF F1@5: 0.24226 (各折选中 alpha: [0.1, 0.1, 0.1, 0.1, 0.1] | V21 线上最佳: 0.24230) | 总耗时: 155.1s
+已保存双版本:
+  1. /home/lmy/projects/Herb_Recommendation_2026/result/submission_v28_stage1.csv 
+  2. /home/lmy/projects/Herb_Recommendation_2026/result/submission_v28_rerank.csv

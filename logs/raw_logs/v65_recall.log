@@ -1,0 +1,16 @@
+=== candidate recall (V55 stage1) ===
+K=  5: hits/row=1.488 rows>=1 hit=0.7291 rows>=5 hits=0.0165
+K= 10: hits/row=2.328 rows>=1 hit=0.8195 rows>=5 hits=0.1339
+K= 20: hits/row=3.368 rows>=1 hit=0.8813 rows>=5 hits=0.3011
+K= 30: hits/row=4.025 rows>=1 hit=0.9120 rows>=5 hits=0.3891
+K= 50: hits/row=4.822 rows>=1 hit=0.9444 rows>=5 hits=0.4856
+K= 60: hits/row=5.092 rows>=1 hit=0.9542 rows>=5 hits=0.5158
+K=100: hits/row=5.723 rows>=1 hit=0.9738 rows>=5 hits=0.5786
+K=200: hits/row=6.276 rows>=1 hit=0.9913 rows>=5 hits=0.6274
+missed true items per row 2.488560639715682 of |G| 6.5135126
+missed rank quantiles [ 35.  44.  68. 118. 196.]
+missed rank bins: 30-49 0.320, 50-99 0.362, 100-199 0.222, >=200 0.096
+stage1 F1 0.2441061536930906
+rows with 0 hits in top-30: 2377
+if every hit in rank 30-59 were recovered, max F1 gain: 0.1639454866447643
+rows with any hit in rank 30-59: 15892

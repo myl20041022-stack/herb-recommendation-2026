@@ -1,0 +1,28 @@
+V55 base OOF 0.24411
+
+=== nested w selection (wide grid) ===
+  fold 0: chosen w=0.55 (train F1=0.24521)
+  fold 1: chosen w=0.70 (train F1=0.24492)
+  fold 2: chosen w=0.55 (train F1=0.24622)
+  fold 3: chosen w=0.55 (train F1=0.24574)
+  fold 4: chosen w=0.65 (train F1=0.24526)
+nested w=[0.55, 0.7, 0.55, 0.55, 0.65] -> nested OOF=0.24500 (base 0.24411)
+
+=== fixed w curve ===
+  w=0.00 OOF=0.24411
+  w=0.05 OOF=0.24444
+  w=0.10 OOF=0.24449
+  w=0.15 OOF=0.24454
+  w=0.20 OOF=0.24468
+  w=0.25 OOF=0.24475
+  w=0.30 OOF=0.24505
+  w=0.35 OOF=0.24517
+  w=0.40 OOF=0.24499
+  w=0.45 OOF=0.24505
+  w=0.50 OOF=0.24527
+  w=0.55 OOF=0.24542
+  w=0.60 OOF=0.24532
+  w=0.65 OOF=0.24533
+  w=0.70 OOF=0.24529
+  w=0.75 OOF=0.24501
+  w=0.80 OOF=0.24452

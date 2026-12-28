@@ -1,0 +1,14 @@
+train rows with an exact duplicate prescription (same combo+herbs): 7141/27012 (0.264)
+train rows whose combo appears >=2 times: 24519/27012 (0.908)
+train rows whose combo appears in test: 21776/27012 (0.806)
+test rows: 6753 distinct test combos: 1663
+
+=== version comparison on subsets ===
+ver       online       all nodup_pres  dup_pres uniq_combo combo_in_test combo_not_test
+v28     0.192988   0.24220    0.23655   0.25795    0.25732      0.23342       0.27873
+v48     0.193351   0.24365    0.23777   0.26004    0.25695      0.23430       0.28257
+v51     0.193485   0.24397    0.23799   0.26059    0.25790      0.23445       0.28353
+v52     0.193720   0.24411    0.23815   0.26069    0.25815      0.23455       0.28384
+v55     0.193762   0.24411    0.23815   0.26069    0.25815      0.23455       0.28384
+v57     0.193706   0.24411    0.23815   0.26069    0.25815      0.23455       0.28384
+v72b    0.193734   0.24449    0.23811   0.26225    0.25858      0.23466       0.28535

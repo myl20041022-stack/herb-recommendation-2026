@@ -1,0 +1,26 @@
+运行设备: cuda (FP32 精确模式)
+症状数分布 训练: min=1 max=16 mean=1.48 | 测试: min=1 max=12 mean=1.57
+已加载冠军 15 路模型池 (1.22 GiB, 耗时 4.4s)，预缓存折叠标签...
+/home/lmy/projects/Herb_Recommendation_2026/run_v15_strat_fp32.py:74: RuntimeWarning: invalid value encountered in divide
+  return float(np.mean(np.where(denom > 0, 2 * prec * rec / denom, 0.0)))
+统一基准 (1.05, 1.05)            | 15模型池嵌套 OOF F1@5: 0.24218 (39.2s)
+阶跃分层 (1.07, 1.03)            | 15模型池嵌套 OOF F1@5: 0.24178 (39.4s)
+阶跃分层 (1.08, 1.02)            | 15模型池嵌套 OOF F1@5: 0.24182 (38.9s)
+阶跃分层 (1.08, 1.00)            | 15模型池嵌套 OOF F1@5: 0.24195 (37.0s)
+阶跃分层 (1.09, 1.01)            | 15模型池嵌套 OOF F1@5: 0.24173 (36.7s)
+平滑自适应 (p1=1.08, g=0.07)      | 15模型池嵌套 OOF F1@5: 0.24176 (36.1s)
+平滑自适应 (p1=1.09, g=0.09)      | 15模型池嵌套 OOF F1@5: 0.24158 (36.7s)
+
+>>> 最优策略 [统一基准 (1.05, 1.05)] 嵌套 OOF F1@5: 0.24218 (原最佳: 0.24218) | 总耗时: 269.5s
+  * v12b-M3     : 0.020
+  * v12b-M4     : 0.170
+  * v12b-M5     : 0.093
+  * v12b-M6     : 0.113
+  * v13-M3      : 0.070
+  * v13-M4      : 0.107
+  * v13-M5      : 0.020
+  * v13-M6      : 0.107
+  * v15-M1      : 0.167
+  * v15-M2      : 0.013
+  * v15-M3      : 0.107
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v15_stratified.csv

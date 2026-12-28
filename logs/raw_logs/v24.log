@@ -1,0 +1,13 @@
+运行设备: cuda | 启动 V21 精准强化版 (V24)...
+共享字符词表维度: 709
+>>> Joint-EASE^R (λ=35) 单模 OOF F1@5: 0.22274
+模型池 M=16 | oof_all 1.30 GiB
+一阶段 16 路基底完成: 0.24218 (耗时 99.5s)
+Fold 1/5 完成 (耗时 17.2s)
+Fold 2/5 完成 (耗时 15.4s)
+Fold 3/5 完成 (耗时 20.6s)
+Fold 4/5 完成 (耗时 25.3s)
+Fold 5/5 完成 (耗时 27.2s)
+
+>>> V24 严格嵌套 5-Fold OOF F1@5: 0.24211 (各折选中 alpha: [0.0, 0.12, 0.12, 0.12, 0.0] | V21 最佳: 0.24230) | 总耗时: 210.0s
+已保存至: /home/lmy/projects/Herb_Recommendation_2026/result/submission_v24.csv
