@@ -2,9 +2,6 @@
 
 课程项目：WEB 搜索与推荐系统导论 · 课程设计报告
 
-- GitHub 仓库：<https://github.com/myl20041022-stack/herb-recommendation-2026>
-- 报告内“代码链接”字段：<https://github.com/myl20041022-stack/herb-recommendation-2026>
-
 **最终线上 F1@5 = `0.19427398889596653`**，较热门基线 `0.17427` 提升 **11.48%**，最终榜单第 **15** 名。
 
 ## 任务与结果
